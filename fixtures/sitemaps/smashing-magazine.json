@@ -1,0 +1,1395 @@
+[
+  {
+    "slug": "smashing-library",
+    "title": "Smashing Library",
+    "url": "https://www.smashingmagazine.com/ebook-bundles/smashing-library/",
+    "source": "smashing-magazine"
+  },
+  {
+    "slug": "accessibility-ebook-bundle-3-ebooks",
+    "title": "Accessibility Ebook Bundle 3 Ebooks",
+    "url": "https://www.smashingmagazine.com/ebook-bundles/accessibility-ebook-bundle-3-ebooks/",
+    "source": "smashing-magazine"
+  },
+  {
+    "slug": "business-ebook-bundle-8-ebooks",
+    "title": "Business Ebook Bundle 8 Ebooks",
+    "url": "https://www.smashingmagazine.com/ebook-bundles/business-ebook-bundle-8-ebooks/",
+    "source": "smashing-magazine"
+  },
+  {
+    "slug": "content-strategy-ebook-bundle-3-ebooks",
+    "title": "Content Strategy Ebook Bundle 3 Ebooks",
+    "url": "https://www.smashingmagazine.com/ebook-bundles/content-strategy-ebook-bundle-3-ebooks/",
+    "source": "smashing-magazine"
+  },
+  {
+    "slug": "front-end-ebook-bundle-4-ebooks",
+    "title": "Front End Ebook Bundle 4 Ebooks",
+    "url": "https://www.smashingmagazine.com/ebook-bundles/front-end-ebook-bundle-4-ebooks/",
+    "source": "smashing-magazine"
+  },
+  {
+    "slug": "ux-ebook-bundle-12-ebooks",
+    "title": "Ux Ebook Bundle 12 Ebooks",
+    "url": "https://www.smashingmagazine.com/ebook-bundles/ux-ebook-bundle-12-ebooks/",
+    "source": "smashing-magazine"
+  },
+  {
+    "slug": "web-design-ebook-bundle-10-ebooks",
+    "title": "Web Design Ebook Bundle 10 Ebooks",
+    "url": "https://www.smashingmagazine.com/ebook-bundles/web-design-ebook-bundle-10-ebooks/",
+    "source": "smashing-magazine"
+  },
+  {
+    "slug": "articles",
+    "title": "Articles",
+    "url": "https://www.smashingmagazine.com/articles/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-03-02T10:00:00+00:00"
+  },
+  {
+    "slug": "css",
+    "title": "Css",
+    "url": "https://www.smashingmagazine.com/category/css/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-03-02T10:00:00+00:00"
+  },
+  {
+    "slug": "getting-started-popover-api",
+    "title": "Getting Started Popover Api",
+    "url": "https://www.smashingmagazine.com/2026/03/getting-started-popover-api/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-03-02T10:00:00+00:00"
+  },
+  {
+    "slug": "godstime-aburu",
+    "title": "Godstime Aburu",
+    "url": "https://www.smashingmagazine.com/author/godstime-aburu/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-03-02T10:00:00+00:00"
+  },
+  {
+    "slug": "html",
+    "title": "Html",
+    "url": "https://www.smashingmagazine.com/category/html/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-03-02T10:00:00+00:00"
+  },
+  {
+    "slug": "tools",
+    "title": "Tools",
+    "url": "https://www.smashingmagazine.com/category/tools/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-03-02T10:00:00+00:00"
+  },
+  {
+    "slug": "christine-vallaure",
+    "title": "Christine Vallaure",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/christine-vallaure/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-03-02T07:30:00+00:00"
+  },
+  {
+    "slug": "person-of-the-week",
+    "title": "Person Of The Week",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-03-02T07:30:00+00:00"
+  },
+  {
+    "slug": "cosima-mielke",
+    "title": "Cosima Mielke",
+    "url": "https://www.smashingmagazine.com/author/cosima-mielke/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-28T09:00:00+00:00"
+  },
+  {
+    "slug": "desktop-wallpaper-calendars-march-2026",
+    "title": "Desktop Wallpaper Calendars March 2026",
+    "url": "https://www.smashingmagazine.com/2026/02/desktop-wallpaper-calendars-march-2026/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-28T09:00:00+00:00"
+  },
+  {
+    "slug": "wallpapers",
+    "title": "Wallpapers",
+    "url": "https://www.smashingmagazine.com/category/wallpapers/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-28T09:00:00+00:00"
+  },
+  {
+    "slug": "events",
+    "title": "Events",
+    "url": "https://www.smashingmagazine.com/category/events/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-26T11:00:00+00:00"
+  },
+  {
+    "slug": "iris-ljesnjanin",
+    "title": "Iris Ljesnjanin",
+    "url": "https://www.smashingmagazine.com/author/iris-ljesnjanin/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-26T11:00:00+00:00"
+  },
+  {
+    "slug": "meet-smashingconf-amsterdam",
+    "title": "Meet Smashingconf Amsterdam",
+    "url": "https://www.smashingmagazine.com/2026/02/meet-smashingconf-amsterdam/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-26T11:00:00+00:00"
+  },
+  {
+    "slug": "smashingconf",
+    "title": "Smashingconf",
+    "url": "https://www.smashingmagazine.com/category/smashingconf/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-26T11:00:00+00:00"
+  },
+  {
+    "slug": "designer-guide-eco-friendly-interfaces",
+    "title": "Designer Guide Eco Friendly Interfaces",
+    "url": "https://www.smashingmagazine.com/2026/02/designer-guide-eco-friendly-interfaces/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-23T10:00:00+00:00"
+  },
+  {
+    "slug": "carrie-webster",
+    "title": "Carrie Webster",
+    "url": "https://www.smashingmagazine.com/author/carrie-webster/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-23T10:00:00+00:00"
+  },
+  {
+    "slug": "design",
+    "title": "Design",
+    "url": "https://www.smashingmagazine.com/category/design/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-23T10:00:00+00:00"
+  },
+  {
+    "slug": "optimization",
+    "title": "Optimization",
+    "url": "https://www.smashingmagazine.com/category/optimization/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-23T10:00:00+00:00"
+  },
+  {
+    "slug": "user-experience",
+    "title": "User Experience",
+    "url": "https://www.smashingmagazine.com/category/user-experience/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-23T10:00:00+00:00"
+  },
+  {
+    "slug": "marie-van-driessche",
+    "title": "Marie Van Driessche",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/marie-van-driessche/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-23T07:30:00+00:00"
+  },
+  {
+    "slug": "designing-streak-system-ux-psychology",
+    "title": "Designing Streak System Ux Psychology",
+    "url": "https://www.smashingmagazine.com/2026/02/designing-streak-system-ux-psychology/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-18T15:00:00+00:00"
+  },
+  {
+    "slug": "psychology",
+    "title": "Psychology",
+    "url": "https://www.smashingmagazine.com/category/psychology/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-18T15:00:00+00:00"
+  },
+  {
+    "slug": "storytelling",
+    "title": "Storytelling",
+    "url": "https://www.smashingmagazine.com/category/storytelling/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-18T15:00:00+00:00"
+  },
+  {
+    "slug": "ux",
+    "title": "Ux",
+    "url": "https://www.smashingmagazine.com/category/ux/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-18T15:00:00+00:00"
+  },
+  {
+    "slug": "victor-ayomipo",
+    "title": "Victor Ayomipo",
+    "url": "https://www.smashingmagazine.com/author/victor-ayomipo/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-18T15:00:00+00:00"
+  },
+  {
+    "slug": "newsletter-team",
+    "title": "Newsletter Team",
+    "url": "https://www.smashingmagazine.com/author/newsletter-team/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-17T16:00:00+02:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-546",
+    "title": "Smashing Newsletter Issue 546",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-546/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-17T16:00:00+02:00"
+  },
+  {
+    "slug": "joe-natoli",
+    "title": "Joe Natoli",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/joe-natoli/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-16T09:00:00+00:00"
+  },
+  {
+    "slug": "building-empathy-centred-ux-framework-mental-health-apps",
+    "title": "Building Empathy Centred Ux Framework Mental Health Apps",
+    "url": "https://www.smashingmagazine.com/2026/02/building-empathy-centred-ux-framework-mental-health-apps/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-13T15:00:00+00:00"
+  },
+  {
+    "slug": "frameworks",
+    "title": "Frameworks",
+    "url": "https://www.smashingmagazine.com/category/frameworks/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-13T15:00:00+00:00"
+  },
+  {
+    "slug": "kat-homan",
+    "title": "Kat Homan",
+    "url": "https://www.smashingmagazine.com/author/kat-homan/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-13T15:00:00+00:00"
+  },
+  {
+    "slug": "mental-health",
+    "title": "Mental Health",
+    "url": "https://www.smashingmagazine.com/category/mental-health/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-13T15:00:00+00:00"
+  },
+  {
+    "slug": "ai",
+    "title": "Ai",
+    "url": "https://www.smashingmagazine.com/category/ai/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-11T13:00:00+00:00"
+  },
+  {
+    "slug": "designing-agentic-ai-practical-ux-patterns",
+    "title": "Designing Agentic Ai Practical Ux Patterns",
+    "url": "https://www.smashingmagazine.com/2026/02/designing-agentic-ai-practical-ux-patterns/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-11T13:00:00+00:00"
+  },
+  {
+    "slug": "victoryocco",
+    "title": "Victoryocco",
+    "url": "https://www.smashingmagazine.com/author/victoryocco/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-11T13:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-545",
+    "title": "Smashing Newsletter Issue 545",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-545/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-10T16:00:00+02:00"
+  },
+  {
+    "slug": "tj-pitre",
+    "title": "Tj Pitre",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/tj-pitre/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-09T09:00:00+00:00"
+  },
+  {
+    "slug": "blake-lundquist",
+    "title": "Blake Lundquist",
+    "url": "https://www.smashingmagazine.com/author/blake-lundquist/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-05T08:00:00+00:00"
+  },
+  {
+    "slug": "coding",
+    "title": "Coding",
+    "url": "https://www.smashingmagazine.com/category/coding/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-05T08:00:00+00:00"
+  },
+  {
+    "slug": "css-scope-alternative-naming-conventions",
+    "title": "Css Scope Alternative Naming Conventions",
+    "url": "https://www.smashingmagazine.com/2026/02/css-scope-alternative-naming-conventions/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-05T08:00:00+00:00"
+  },
+  {
+    "slug": "techniques",
+    "title": "Techniques",
+    "url": "https://www.smashingmagazine.com/category/techniques/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-05T08:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-544",
+    "title": "Smashing Newsletter Issue 544",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-544/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-03T16:00:00+02:00"
+  },
+  {
+    "slug": "combobox-vs-multiselect-vs-listbox",
+    "title": "Combobox Vs Multiselect Vs Listbox",
+    "url": "https://www.smashingmagazine.com/2026/02/combobox-vs-multiselect-vs-listbox/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-03T10:00:00+00:00"
+  },
+  {
+    "slug": "ui",
+    "title": "Ui",
+    "url": "https://www.smashingmagazine.com/category/ui/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-03T10:00:00+00:00"
+  },
+  {
+    "slug": "vitaly-friedman",
+    "title": "Vitaly Friedman",
+    "url": "https://www.smashingmagazine.com/author/vitaly-friedman/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-03T10:00:00+00:00"
+  },
+  {
+    "slug": "christopher-nguyen",
+    "title": "Christopher Nguyen",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/christopher-nguyen/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-02-02T09:00:00+00:00"
+  },
+  {
+    "slug": "desktop-wallpaper-calendars-february-2026",
+    "title": "Desktop Wallpaper Calendars February 2026",
+    "url": "https://www.smashingmagazine.com/2026/01/desktop-wallpaper-calendars-february-2026/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-31T09:00:00+00:00"
+  },
+  {
+    "slug": "practical-use-ai-coding-tools-responsible-developer",
+    "title": "Practical Use Ai Coding Tools Responsible Developer",
+    "url": "https://www.smashingmagazine.com/2026/01/practical-use-ai-coding-tools-responsible-developer/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-30T13:00:00+00:00"
+  },
+  {
+    "slug": "stefan-kaltenegger",
+    "title": "Stefan Kaltenegger",
+    "url": "https://www.smashingmagazine.com/author/stefan-kaltenegger/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-30T13:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-543",
+    "title": "Smashing Newsletter Issue 543",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-543/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-27T16:00:00+02:00"
+  },
+  {
+    "slug": "gabriel-shoyombo",
+    "title": "Gabriel Shoyombo",
+    "url": "https://www.smashingmagazine.com/author/gabriel-shoyombo/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-27T10:00:00+00:00"
+  },
+  {
+    "slug": "unstacking-css-stacking-contexts",
+    "title": "Unstacking Css Stacking Contexts",
+    "url": "https://www.smashingmagazine.com/2026/01/unstacking-css-stacking-contexts/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-27T10:00:00+00:00"
+  },
+  {
+    "slug": "gemma-helyer",
+    "title": "Gemma Helyer",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/gemma-helyer/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-26T09:00:00+00:00"
+  },
+  {
+    "slug": "beyond-generative-rise-agentic-ai-user-centric-design",
+    "title": "Beyond Generative Rise Agentic Ai User Centric Design",
+    "url": "https://www.smashingmagazine.com/2026/01/beyond-generative-rise-agentic-ai-user-centric-design/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-22T13:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-542",
+    "title": "Smashing Newsletter Issue 542",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-542/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-20T16:00:00+02:00"
+  },
+  {
+    "slug": "amit-sheen",
+    "title": "Amit Sheen",
+    "url": "https://www.smashingmagazine.com/author/amit-sheen/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-20T10:00:00+00:00"
+  },
+  {
+    "slug": "design-systems",
+    "title": "Design Systems",
+    "url": "https://www.smashingmagazine.com/category/design-systems/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-20T10:00:00+00:00"
+  },
+  {
+    "slug": "responsive-design",
+    "title": "Responsive Design",
+    "url": "https://www.smashingmagazine.com/category/responsive-design/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-20T10:00:00+00:00"
+  },
+  {
+    "slug": "rethinking-pixel-perfect-web-design",
+    "title": "Rethinking Pixel Perfect Web Design",
+    "url": "https://www.smashingmagazine.com/2026/01/rethinking-pixel-perfect-web-design/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-20T10:00:00+00:00"
+  },
+  {
+    "slug": "web-design",
+    "title": "Web Design",
+    "url": "https://www.smashingmagazine.com/category/web-design/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-20T10:00:00+00:00"
+  },
+  {
+    "slug": "laura-herman",
+    "title": "Laura Herman",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/laura-herman/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-19T09:00:00+00:00"
+  },
+  {
+    "slug": "andy-clarke",
+    "title": "Andy Clarke",
+    "url": "https://www.smashingmagazine.com/author/andy-clarke/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-14T10:00:00+00:00"
+  },
+  {
+    "slug": "animation",
+    "title": "Animation",
+    "url": "https://www.smashingmagazine.com/category/animation/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-14T10:00:00+00:00"
+  },
+  {
+    "slug": "smashing-animations-part-8-css-relative-colour",
+    "title": "Smashing Animations Part 8 Css Relative Colour",
+    "url": "https://www.smashingmagazine.com/2026/01/smashing-animations-part-8-css-relative-colour/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-14T10:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-541",
+    "title": "Smashing Newsletter Issue 541",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-541/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-13T16:00:00+02:00"
+  },
+  {
+    "slug": "career",
+    "title": "Career",
+    "url": "https://www.smashingmagazine.com/category/career/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-12T10:00:00+00:00"
+  },
+  {
+    "slug": "inspiration",
+    "title": "Inspiration",
+    "url": "https://www.smashingmagazine.com/category/inspiration/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-12T10:00:00+00:00"
+  },
+  {
+    "slug": "ux-product-designer-career-paths",
+    "title": "Ux Product Designer Career Paths",
+    "url": "https://www.smashingmagazine.com/2026/01/ux-product-designer-career-paths/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-12T10:00:00+00:00"
+  },
+  {
+    "slug": "daniel-schwarz",
+    "title": "Daniel Schwarz",
+    "url": "https://www.smashingmagazine.com/author/daniel-schwarz/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-08T08:00:00+00:00"
+  },
+  {
+    "slug": "penpot-experimenting-mcp-servers-ai-powered-design-workflows",
+    "title": "Penpot Experimenting Mcp Servers Ai Powered Design Workflows",
+    "url": "https://www.smashingmagazine.com/2026/01/penpot-experimenting-mcp-servers-ai-powered-design-workflows/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-08T08:00:00+00:00"
+  },
+  {
+    "slug": "workflow",
+    "title": "Workflow",
+    "url": "https://www.smashingmagazine.com/category/workflow/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-08T08:00:00+00:00"
+  },
+  {
+    "slug": "communication",
+    "title": "Communication",
+    "url": "https://www.smashingmagazine.com/category/communication/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-07T10:00:00+00:00"
+  },
+  {
+    "slug": "joas-pambou",
+    "title": "Joas Pambou",
+    "url": "https://www.smashingmagazine.com/author/joas-pambou/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-07T10:00:00+00:00"
+  },
+  {
+    "slug": "pivoting-career-without-starting-from-scratch",
+    "title": "Pivoting Career Without Starting From Scratch",
+    "url": "https://www.smashingmagazine.com/2026/01/pivoting-career-without-starting-from-scratch/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-07T10:00:00+00:00"
+  },
+  {
+    "slug": "skills",
+    "title": "Skills",
+    "url": "https://www.smashingmagazine.com/category/skills/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-07T10:00:00+00:00"
+  },
+  {
+    "slug": "renee-reid",
+    "title": "Renee Reid",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/renee-reid/",
+    "source": "smashing-magazine",
+    "lastmod": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "slug": "desktop-wallpaper-calendars-january-2026",
+    "title": "Desktop Wallpaper Calendars January 2026",
+    "url": "https://www.smashingmagazine.com/2025/12/desktop-wallpaper-calendars-january-2026/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-31T09:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-540",
+    "title": "Smashing Newsletter Issue 540",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-540/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-30T16:00:00+02:00"
+  },
+  {
+    "slug": "accessibility",
+    "title": "Accessibility",
+    "url": "https://www.smashingmagazine.com/category/accessibility/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-30T10:00:00+00:00"
+  },
+  {
+    "slug": "how-design-for-with-deaf-people",
+    "title": "How Design For With Deaf People",
+    "url": "https://www.smashingmagazine.com/2025/12/how-design-for-with-deaf-people/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-30T10:00:00+00:00"
+  },
+  {
+    "slug": "calvin-robertson",
+    "title": "Calvin Robertson",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/calvin-robertson/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-29T08:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-539",
+    "title": "Smashing Newsletter Issue 539",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-539/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-23T16:00:00+02:00"
+  },
+  {
+    "slug": "giving-users-voice-virtual-personas",
+    "title": "Giving Users Voice Virtual Personas",
+    "url": "https://www.smashingmagazine.com/2025/12/giving-users-voice-virtual-personas/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-23T10:00:00+00:00"
+  },
+  {
+    "slug": "paul-boag",
+    "title": "Paul Boag",
+    "url": "https://www.smashingmagazine.com/author/paul-boag/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-23T10:00:00+00:00"
+  },
+  {
+    "slug": "user-research",
+    "title": "User Research",
+    "url": "https://www.smashingmagazine.com/category/user-research/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-23T10:00:00+00:00"
+  },
+  {
+    "slug": "yegor-gilyov",
+    "title": "Yegor Gilyov",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/yegor-gilyov/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-22T08:00:00+00:00"
+  },
+  {
+    "slug": "how-measure-impact-features-tars",
+    "title": "How Measure Impact Features Tars",
+    "url": "https://www.smashingmagazine.com/2025/12/how-measure-impact-features-tars/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-19T10:00:00+00:00"
+  },
+  {
+    "slug": "smashing-animations-part-7-recreating-toon-text-css-svg",
+    "title": "Smashing Animations Part 7 Recreating Toon Text Css Svg",
+    "url": "https://www.smashingmagazine.com/2025/12/smashing-animations-part-7-recreating-toon-text-css-svg/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-17T10:00:00+00:00"
+  },
+  {
+    "slug": "svg",
+    "title": "Svg",
+    "url": "https://www.smashingmagazine.com/category/svg/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-17T10:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-538",
+    "title": "Smashing Newsletter Issue 538",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-538/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-16T16:00:00+02:00"
+  },
+  {
+    "slug": "kilian-valkhof",
+    "title": "Kilian Valkhof",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/kilian-valkhof/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-15T08:30:00+00:00"
+  },
+  {
+    "slug": "accessible-ux-research-ebook-release",
+    "title": "Accessible Ux Research Ebook Release",
+    "url": "https://www.smashingmagazine.com/2025/12/accessible-ux-research-ebook-release/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-09T16:00:00+00:00"
+  },
+  {
+    "slug": "ari-stiles",
+    "title": "Ari Stiles",
+    "url": "https://www.smashingmagazine.com/author/ari-stiles/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-09T16:00:00+00:00"
+  },
+  {
+    "slug": "smashing-books",
+    "title": "Smashing Books",
+    "url": "https://www.smashingmagazine.com/category/smashing-books/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-09T16:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-537",
+    "title": "Smashing Newsletter Issue 537",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-537/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-09T16:00:00+02:00"
+  },
+  {
+    "slug": "brecht-de-ruyte",
+    "title": "Brecht De Ruyte",
+    "url": "https://www.smashingmagazine.com/author/brecht-de-ruyte/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-09T10:00:00+00:00"
+  },
+  {
+    "slug": "state-logic-native-power-css-wrapped-2025",
+    "title": "State Logic Native Power Css Wrapped 2025",
+    "url": "https://www.smashingmagazine.com/2025/12/state-logic-native-power-css-wrapped-2025/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-09T10:00:00+00:00"
+  },
+  {
+    "slug": "how-ux-professionals-can-lead-ai-strategy",
+    "title": "How Ux Professionals Can Lead Ai Strategy",
+    "url": "https://www.smashingmagazine.com/2025/12/how-ux-professionals-can-lead-ai-strategy/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-08T08:00:00+00:00"
+  },
+  {
+    "slug": "james-lang",
+    "title": "James Lang",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/james-lang/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-08T07:30:00+00:00"
+  },
+  {
+    "slug": "beyond-black-box-practical-xai-ux-practitioners",
+    "title": "Beyond Black Box Practical Xai Ux Practitioners",
+    "url": "https://www.smashingmagazine.com/2025/12/beyond-black-box-practical-xai-ux-practitioners/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-05T15:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-536",
+    "title": "Smashing Newsletter Issue 536",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-536/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-02T16:00:00+02:00"
+  },
+  {
+    "slug": "css-grid",
+    "title": "Css Grid",
+    "url": "https://www.smashingmagazine.com/category/css-grid/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-02T10:00:00+00:00"
+  },
+  {
+    "slug": "masonry-things-you-wont-need-library-anymore",
+    "title": "Masonry Things You Wont Need Library Anymore",
+    "url": "https://www.smashingmagazine.com/2025/12/masonry-things-you-wont-need-library-anymore/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-02T10:00:00+00:00"
+  },
+  {
+    "slug": "patrickbrosset",
+    "title": "Patrickbrosset",
+    "url": "https://www.smashingmagazine.com/author/patrickbrosset/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-02T10:00:00+00:00"
+  },
+  {
+    "slug": "alwar-pillai",
+    "title": "Alwar Pillai",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/alwar-pillai/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-12-01T09:00:00+00:00"
+  },
+  {
+    "slug": "desktop-wallpaper-calendars-december-2025",
+    "title": "Desktop Wallpaper Calendars December 2025",
+    "url": "https://www.smashingmagazine.com/2025/11/desktop-wallpaper-calendars-december-2025/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-30T09:00:00+00:00"
+  },
+  {
+    "slug": "captcha",
+    "title": "Captcha",
+    "url": "https://www.smashingmagazine.com/category/captcha/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-27T10:00:00+00:00"
+  },
+  {
+    "slug": "eleanor-hecks",
+    "title": "Eleanor Hecks",
+    "url": "https://www.smashingmagazine.com/author/eleanor-hecks/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-27T10:00:00+00:00"
+  },
+  {
+    "slug": "accessibility-problem-authentication-methods-captcha",
+    "title": "Accessibility Problem Authentication Methods Captcha",
+    "url": "https://www.smashingmagazine.com/2025/11/accessibility-problem-authentication-methods-captcha/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-27T10:00:00+00:00"
+  },
+  {
+    "slug": "usability",
+    "title": "Usability",
+    "url": "https://www.smashingmagazine.com/category/usability/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-27T10:00:00+00:00"
+  },
+  {
+    "slug": "design-system-culture",
+    "title": "Design System Culture",
+    "url": "https://www.smashingmagazine.com/2025/11/design-system-culture/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-25T18:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-535",
+    "title": "Smashing Newsletter Issue 535",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-535/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-25T16:00:00+02:00"
+  },
+  {
+    "slug": "design-patterns",
+    "title": "Design Patterns",
+    "url": "https://www.smashingmagazine.com/category/design-patterns/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-24T13:00:00+00:00"
+  },
+  {
+    "slug": "designing-for-stress-emergency",
+    "title": "Designing For Stress Emergency",
+    "url": "https://www.smashingmagazine.com/2025/11/designing-for-stress-emergency/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-24T13:00:00+00:00"
+  },
+  {
+    "slug": "mat-marquis",
+    "title": "Mat Marquis",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/mat-marquis/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-24T08:00:00+00:00"
+  },
+  {
+    "slug": "keyframes-tokens-standardizing-animation-across-projects",
+    "title": "Keyframes Tokens Standardizing Animation Across Projects",
+    "url": "https://www.smashingmagazine.com/2025/11/keyframes-tokens-standardizing-animation-across-projects/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-21T08:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-534",
+    "title": "Smashing Newsletter Issue 534",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-534/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-18T16:00:00+02:00"
+  },
+  {
+    "slug": "simplifying-server-management-ai-automation",
+    "title": "Simplifying Server Management Ai Automation",
+    "url": "https://www.smashingmagazine.com/2025/11/simplifying-server-management-ai-automation/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-18T10:00:00+00:00"
+  },
+  {
+    "slug": "mansoor-ahmed-khan",
+    "title": "Mansoor Ahmed Khan",
+    "url": "https://www.smashingmagazine.com/author/mansoor-ahmed-khan/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-18T10:00:00+00:00"
+  },
+  {
+    "slug": "performance",
+    "title": "Performance",
+    "url": "https://www.smashingmagazine.com/category/performance/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-18T10:00:00+00:00"
+  },
+  {
+    "slug": "mark-eddleston",
+    "title": "Mark Eddleston",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/mark-eddleston/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-17T09:00:00+00:00"
+  },
+  {
+    "slug": "css-gamepad-api-visual-debugging-css-layers",
+    "title": "Css Gamepad Api Visual Debugging Css Layers",
+    "url": "https://www.smashingmagazine.com/2025/11/css-gamepad-api-visual-debugging-css-layers/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-14T13:00:00+00:00"
+  },
+  {
+    "slug": "debugging",
+    "title": "Debugging",
+    "url": "https://www.smashingmagazine.com/category/debugging/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-14T13:00:00+00:00"
+  },
+  {
+    "slug": "bryan-rasmussen",
+    "title": "Bryan Rasmussen",
+    "url": "https://www.smashingmagazine.com/author/bryan-rasmussen/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-13T08:00:00+00:00"
+  },
+  {
+    "slug": "older-tech-browser-stack",
+    "title": "Older Tech Browser Stack",
+    "url": "https://www.smashingmagazine.com/2025/11/older-tech-browser-stack/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-13T08:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-533",
+    "title": "Smashing Newsletter Issue 533",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-533/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-11T16:00:00+02:00"
+  },
+  {
+    "slug": "effectively-monitoring-web-performance",
+    "title": "Effectively Monitoring Web Performance",
+    "url": "https://www.smashingmagazine.com/2025/11/effectively-monitoring-web-performance/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-11T10:00:00+00:00"
+  },
+  {
+    "slug": "matt-zeunert",
+    "title": "Matt Zeunert",
+    "url": "https://www.smashingmagazine.com/author/matt-zeunert/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-11T10:00:00+00:00"
+  },
+  {
+    "slug": "debbie-levitt",
+    "title": "Debbie Levitt",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/debbie-levitt/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-10T08:30:00+00:00"
+  },
+  {
+    "slug": "smashing-animations-part-6-svgs-css-custom-properties",
+    "title": "Smashing Animations Part 6 Svgs Css Custom Properties",
+    "url": "https://www.smashingmagazine.com/2025/11/smashing-animations-part-6-svgs-css-custom-properties/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-07T15:00:00+00:00"
+  },
+  {
+    "slug": "business",
+    "title": "Business",
+    "url": "https://www.smashingmagazine.com/category/business/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-05T13:00:00+00:00"
+  },
+  {
+    "slug": "practical-guide-ux-strategy",
+    "title": "Practical Guide Ux Strategy",
+    "url": "https://www.smashingmagazine.com/2025/11/practical-guide-ux-strategy/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-05T13:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-532",
+    "title": "Smashing Newsletter Issue 532",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-532/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-04T16:00:00+02:00"
+  },
+  {
+    "slug": "how-leverage-component-variants-penpot",
+    "title": "How Leverage Component Variants Penpot",
+    "url": "https://www.smashingmagazine.com/2025/11/how-leverage-component-variants-penpot/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-04T10:00:00+00:00"
+  },
+  {
+    "slug": "ozan-oztaskiran",
+    "title": "Ozan Oztaskiran",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/ozan-oztaskiran/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-11-03T09:00:00+00:00"
+  },
+  {
+    "slug": "desktop-wallpaper-calendars-november-2025",
+    "title": "Desktop Wallpaper Calendars November 2025",
+    "url": "https://www.smashingmagazine.com/2025/10/desktop-wallpaper-calendars-november-2025/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-31T12:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-531",
+    "title": "Smashing Newsletter Issue 531",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-531/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-28T16:00:00+02:00"
+  },
+  {
+    "slug": "javascript",
+    "title": "Javascript",
+    "url": "https://www.smashingmagazine.com/category/javascript/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-27T13:00:00+00:00"
+  },
+  {
+    "slug": "javascript-for-everyone-iterators",
+    "title": "Javascript For Everyone Iterators",
+    "url": "https://www.smashingmagazine.com/2025/10/javascript-for-everyone-iterators/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-27T13:00:00+00:00"
+  },
+  {
+    "slug": "iain-bean",
+    "title": "Iain Bean",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/iain-bean/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-27T09:00:00+00:00"
+  },
+  {
+    "slug": "ambient-animations-web-design-practical-applications-part2",
+    "title": "Ambient Animations Web Design Practical Applications Part2",
+    "url": "https://www.smashingmagazine.com/2025/10/ambient-animations-web-design-practical-applications-part2/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-22T13:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-530",
+    "title": "Smashing Newsletter Issue 530",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-530/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-21T16:00:00+02:00"
+  },
+  {
+    "slug": "sean-goedecke",
+    "title": "Sean Goedecke",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/sean-goedecke/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-20T12:30:00+00:00"
+  },
+  {
+    "slug": "ai-ux-achieve-more-with-less",
+    "title": "Ai Ux Achieve More With Less",
+    "url": "https://www.smashingmagazine.com/2025/10/ai-ux-achieve-more-with-less/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-17T08:00:00+00:00"
+  },
+  {
+    "slug": "how-make-ux-research-hard-to-ignore",
+    "title": "How Make Ux Research Hard To Ignore",
+    "url": "https://www.smashingmagazine.com/2025/10/how-make-ux-research-hard-to-ignore/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-16T13:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-529",
+    "title": "Smashing Newsletter Issue 529",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-529/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-14T16:00:00+02:00"
+  },
+  {
+    "slug": "colors",
+    "title": "Colors",
+    "url": "https://www.smashingmagazine.com/category/colors/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-13T10:00:00+00:00"
+  },
+  {
+    "slug": "frederick-o-brien",
+    "title": "Frederick O Brien",
+    "url": "https://www.smashingmagazine.com/author/frederick-o-brien/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-13T10:00:00+00:00"
+  },
+  {
+    "slug": "opinion-column",
+    "title": "Opinion Column",
+    "url": "https://www.smashingmagazine.com/category/opinion-column/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-13T10:00:00+00:00"
+  },
+  {
+    "slug": "the-grayscale-problem",
+    "title": "The Grayscale Problem",
+    "url": "https://www.smashingmagazine.com/2025/10/the-grayscale-problem/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-13T10:00:00+00:00"
+  },
+  {
+    "slug": "miranda-slayter",
+    "title": "Miranda Slayter",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/miranda-slayter/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-13T08:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-528",
+    "title": "Smashing Newsletter Issue 528",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-528/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-07T16:00:00+02:00"
+  },
+  {
+    "slug": "smashing-animations-part-5-building-adaptive-svgs",
+    "title": "Smashing Animations Part 5 Building Adaptive Svgs",
+    "url": "https://www.smashingmagazine.com/2025/10/smashing-animations-part-5-building-adaptive-svgs/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-06T13:00:00+00:00"
+  },
+  {
+    "slug": "tanner-christensen",
+    "title": "Tanner Christensen",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/tanner-christensen/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-06T08:00:00+00:00"
+  },
+  {
+    "slug": "intent-prototyping-practical-guide-building-clarity",
+    "title": "Intent Prototyping Practical Guide Building Clarity",
+    "url": "https://www.smashingmagazine.com/2025/10/intent-prototyping-practical-guide-building-clarity/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-03T10:00:00+00:00"
+  },
+  {
+    "slug": "process",
+    "title": "Process",
+    "url": "https://www.smashingmagazine.com/category/process/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-10-03T10:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-527",
+    "title": "Smashing Newsletter Issue 527",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-527/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-30T16:00:00+02:00"
+  },
+  {
+    "slug": "desktop-wallpaper-calendars-october-2025",
+    "title": "Desktop Wallpaper Calendars October 2025",
+    "url": "https://www.smashingmagazine.com/2025/09/desktop-wallpaper-calendars-october-2025/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-30T11:00:00+00:00"
+  },
+  {
+    "slug": "filippos-protogeridis",
+    "title": "Filippos Protogeridis",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/filippos-protogeridis/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-29T08:00:00+00:00"
+  },
+  {
+    "slug": "from-prompt-to-partner-designing-custom-ai-assistant",
+    "title": "From Prompt To Partner Designing Custom Ai Assistant",
+    "url": "https://www.smashingmagazine.com/2025/09/from-prompt-to-partner-designing-custom-ai-assistant/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-26T10:00:00+00:00"
+  },
+  {
+    "slug": "lyndon-cerejo",
+    "title": "Lyndon Cerejo",
+    "url": "https://www.smashingmagazine.com/author/lyndon-cerejo/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-26T10:00:00+00:00"
+  },
+  {
+    "slug": "intent-prototyping-pure-vibe-coding-enterprise-ux",
+    "title": "Intent Prototyping Pure Vibe Coding Enterprise Ux",
+    "url": "https://www.smashingmagazine.com/2025/09/intent-prototyping-pure-vibe-coding-enterprise-ux/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-24T17:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-526",
+    "title": "Smashing Newsletter Issue 526",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-526/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-23T16:00:00+02:00"
+  },
+  {
+    "slug": "ambient-animations-web-design-principles-implementation",
+    "title": "Ambient Animations Web Design Principles Implementation",
+    "url": "https://www.smashingmagazine.com/2025/09/ambient-animations-web-design-principles-implementation/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-22T13:00:00+00:00"
+  },
+  {
+    "slug": "simonas-maciulis",
+    "title": "Simonas Maciulis",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/simonas-maciulis/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-22T07:30:00+00:00"
+  },
+  {
+    "slug": "guides",
+    "title": "Guides",
+    "url": "https://www.smashingmagazine.com/category/guides/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-19T10:00:00+00:00"
+  },
+  {
+    "slug": "psychology-trust-ai-guide-measuring-designing-user-confidence",
+    "title": "Psychology Trust Ai Guide Measuring Designing User Confidence",
+    "url": "https://www.smashingmagazine.com/2025/09/psychology-trust-ai-guide-measuring-designing-user-confidence/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-19T10:00:00+00:00"
+  },
+  {
+    "slug": "how-minimize-environmental-impact-website",
+    "title": "How Minimize Environmental Impact Website",
+    "url": "https://www.smashingmagazine.com/2025/09/how-minimize-environmental-impact-website/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-18T10:00:00+00:00"
+  },
+  {
+    "slug": "james-chudley",
+    "title": "James Chudley",
+    "url": "https://www.smashingmagazine.com/author/james-chudley/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-18T10:00:00+00:00"
+  },
+  {
+    "slug": "api",
+    "title": "Api",
+    "url": "https://www.smashingmagazine.com/category/api/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-16T17:00:00+00:00"
+  },
+  {
+    "slug": "preethi-sam",
+    "title": "Preethi Sam",
+    "url": "https://www.smashingmagazine.com/author/preethi-sam/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-16T17:00:00+00:00"
+  },
+  {
+    "slug": "research",
+    "title": "Research",
+    "url": "https://www.smashingmagazine.com/category/research/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-16T17:00:00+00:00"
+  },
+  {
+    "slug": "serpapi-complete-api-fetching-search-engine-data",
+    "title": "Serpapi Complete Api Fetching Search Engine Data",
+    "url": "https://www.smashingmagazine.com/2025/09/serpapi-complete-api-fetching-search-engine-data/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-16T17:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-525",
+    "title": "Smashing Newsletter Issue 525",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-525/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-16T16:00:00+02:00"
+  },
+  {
+    "slug": "functional-personas-ai-lean-practical-workflow",
+    "title": "Functional Personas Ai Lean Practical Workflow",
+    "url": "https://www.smashingmagazine.com/2025/09/functional-personas-ai-lean-practical-workflow/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-16T08:00:00+00:00"
+  },
+  {
+    "slug": "creating-elastic-bounce-effects-expressive-animator",
+    "title": "Creating Elastic Bounce Effects Expressive Animator",
+    "url": "https://www.smashingmagazine.com/2025/09/creating-elastic-bounce-effects-expressive-animator/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-15T10:00:00+00:00"
+  },
+  {
+    "slug": "marius-sarca",
+    "title": "Marius Sarca",
+    "url": "https://www.smashingmagazine.com/author/marius-sarca/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-15T10:00:00+00:00"
+  },
+  {
+    "slug": "frank-elavsky",
+    "title": "Frank Elavsky",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/frank-elavsky/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-15T09:00:00+00:00"
+  },
+  {
+    "slug": "data-visualization",
+    "title": "Data Visualization",
+    "url": "https://www.smashingmagazine.com/category/data-visualization/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-12T15:00:00+00:00"
+  },
+  {
+    "slug": "ux-strategies-real-time-dashboards",
+    "title": "Ux Strategies Real Time Dashboards",
+    "url": "https://www.smashingmagazine.com/2025/09/ux-strategies-real-time-dashboards/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-12T15:00:00+00:00"
+  },
+  {
+    "slug": "karan-rawal",
+    "title": "Karan Rawal",
+    "url": "https://www.smashingmagazine.com/author/karan-rawal/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-12T15:00:00+00:00"
+  },
+  {
+    "slug": "integrating-css-cascade-layers-existing-project",
+    "title": "Integrating Css Cascade Layers Existing Project",
+    "url": "https://www.smashingmagazine.com/2025/09/integrating-css-cascade-layers-existing-project/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-10T10:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-524",
+    "title": "Smashing Newsletter Issue 524",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-524/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-09T16:00:00+02:00"
+  },
+  {
+    "slug": "artiom-dashinsky",
+    "title": "Artiom Dashinsky",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/artiom-dashinsky/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-08T08:00:00+00:00"
+  },
+  {
+    "slug": "designing-tv-principles-patterns-practical-guidance",
+    "title": "Designing Tv Principles Patterns Practical Guidance",
+    "url": "https://www.smashingmagazine.com/2025/09/designing-tv-principles-patterns-practical-guidance/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-04T10:00:00+00:00"
+  },
+  {
+    "slug": "milan-balac",
+    "title": "Milan Balac",
+    "url": "https://www.smashingmagazine.com/author/milan-balac/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-04T10:00:00+00:00"
+  },
+  {
+    "slug": "tv",
+    "title": "Tv",
+    "url": "https://www.smashingmagazine.com/category/tv/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-04T10:00:00+00:00"
+  },
+  {
+    "slug": "smashing-newsletter-issue-523",
+    "title": "Smashing Newsletter Issue 523",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-523/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-02T16:00:00+02:00"
+  },
+  {
+    "slug": "adham-dannaway",
+    "title": "Adham Dannaway",
+    "url": "https://www.smashingmagazine.com/person-of-the-week/adham-dannaway/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-09-01T08:00:00+00:00"
+  },
+  {
+    "slug": "desktop-wallpaper-calendars-september-2025",
+    "title": "Desktop Wallpaper Calendars September 2025",
+    "url": "https://www.smashingmagazine.com/2025/08/desktop-wallpaper-calendars-september-2025/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-08-31T08:00:00+00:00"
+  },
+  {
+    "slug": "prompting-design-act-brief-guide-iterate-ai",
+    "title": "Prompting Design Act Brief Guide Iterate Ai",
+    "url": "https://www.smashingmagazine.com/2025/08/prompting-design-act-brief-guide-iterate-ai/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-08-29T10:00:00+00:00"
+  },
+  {
+    "slug": "designing-tv-evergreen-pattern-shapes-tv-experiences",
+    "title": "Designing Tv Evergreen Pattern Shapes Tv Experiences",
+    "url": "https://www.smashingmagazine.com/2025/08/designing-tv-evergreen-pattern-shapes-tv-experiences/",
+    "source": "smashing-magazine",
+    "lastmod": "2025-08-27T13:00:00+00:00"
+  }
+]

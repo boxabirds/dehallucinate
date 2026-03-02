@@ -1,0 +1,23 @@
+{
+  "name": "@dehallucinate/fixtures",
+  "version": "0.1.0",
+  "description": "Fetch real sitemaps and generate cross-language test fixtures for the slug matching engine",
+  "type": "module",
+  "scripts": {
+    "fetch": "tsx fetch-sitemaps.ts",
+    "generate": "tsx generate-test-cases.ts",
+    "all": "tsx fetch-sitemaps.ts && tsx generate-test-cases.ts"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

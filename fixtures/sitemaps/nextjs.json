@@ -1,0 +1,1402 @@
+[
+  {
+    "slug": "blog",
+    "title": "Blog",
+    "url": "https://nextjs.org/blog",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T12:14:01.537Z"
+  },
+  {
+    "slug": "CVE-2025-66478",
+    "title": "CVE 2025 66478",
+    "url": "https://nextjs.org/blog/CVE-2025-66478",
+    "source": "nextjs",
+    "lastmod": "2026-02-25T10:21:14.391Z"
+  },
+  {
+    "slug": "agentic-future",
+    "title": "Agentic Future",
+    "url": "https://nextjs.org/blog/agentic-future",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T14:19:05.526Z"
+  },
+  {
+    "slug": "building-apis-with-nextjs",
+    "title": "Building Apis With Nextjs",
+    "url": "https://nextjs.org/blog/building-apis-with-nextjs",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "composable-caching",
+    "title": "Composable Caching",
+    "url": "https://nextjs.org/blog/composable-caching",
+    "source": "nextjs",
+    "lastmod": "2026-02-28T14:05:58.038Z"
+  },
+  {
+    "slug": "create-next-app",
+    "title": "Create Next App",
+    "url": "https://nextjs.org/blog/create-next-app",
+    "source": "nextjs",
+    "lastmod": "2026-02-17T21:12:26.535Z"
+  },
+  {
+    "slug": "incremental-adoption",
+    "title": "Incremental Adoption",
+    "url": "https://nextjs.org/blog/incremental-adoption",
+    "source": "nextjs",
+    "lastmod": "2026-02-28T21:05:40.160Z"
+  },
+  {
+    "slug": "june-2023-update",
+    "title": "June 2023 Update",
+    "url": "https://nextjs.org/blog/june-2023-update",
+    "source": "nextjs",
+    "lastmod": "2026-02-17T19:21:53.957Z"
+  },
+  {
+    "slug": "layouts-rfc",
+    "title": "Layouts Rfc",
+    "url": "https://nextjs.org/blog/layouts-rfc",
+    "source": "nextjs",
+    "lastmod": "2026-02-17T09:19:04.586Z"
+  },
+  {
+    "slug": "next-10",
+    "title": "Next 10",
+    "url": "https://nextjs.org/blog/next-10",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "next-10-1",
+    "title": "Next 10 1",
+    "url": "https://nextjs.org/blog/next-10-1",
+    "source": "nextjs",
+    "lastmod": "2026-02-16T19:15:46.029Z"
+  },
+  {
+    "slug": "next-10-2",
+    "title": "Next 10 2",
+    "url": "https://nextjs.org/blog/next-10-2",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T00:45:37.516Z"
+  },
+  {
+    "slug": "next-11",
+    "title": "Next 11",
+    "url": "https://nextjs.org/blog/next-11",
+    "source": "nextjs",
+    "lastmod": "2026-02-27T11:13:54.917Z"
+  },
+  {
+    "slug": "next-11-1",
+    "title": "Next 11 1",
+    "url": "https://nextjs.org/blog/next-11-1",
+    "source": "nextjs",
+    "lastmod": "2026-03-01T15:05:56.494Z"
+  },
+  {
+    "slug": "next-12",
+    "title": "Next 12",
+    "url": "https://nextjs.org/blog/next-12",
+    "source": "nextjs",
+    "lastmod": "2026-02-15T23:07:48.914Z"
+  },
+  {
+    "slug": "next-12-1",
+    "title": "Next 12 1",
+    "url": "https://nextjs.org/blog/next-12-1",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T12:14:01.537Z"
+  },
+  {
+    "slug": "next-12-2",
+    "title": "Next 12 2",
+    "url": "https://nextjs.org/blog/next-12-2",
+    "source": "nextjs",
+    "lastmod": "2026-02-28T19:06:18.732Z"
+  },
+  {
+    "slug": "next-12-3",
+    "title": "Next 12 3",
+    "url": "https://nextjs.org/blog/next-12-3",
+    "source": "nextjs",
+    "lastmod": "2026-02-25T05:31:19.957Z"
+  },
+  {
+    "slug": "next-13",
+    "title": "Next 13",
+    "url": "https://nextjs.org/blog/next-13",
+    "source": "nextjs",
+    "lastmod": "2026-02-15T09:09:46.496Z"
+  },
+  {
+    "slug": "next-13-1",
+    "title": "Next 13 1",
+    "url": "https://nextjs.org/blog/next-13-1",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T19:17:06.324Z"
+  },
+  {
+    "slug": "next-13-2",
+    "title": "Next 13 2",
+    "url": "https://nextjs.org/blog/next-13-2",
+    "source": "nextjs",
+    "lastmod": "2026-02-27T16:12:43.889Z"
+  },
+  {
+    "slug": "next-13-3",
+    "title": "Next 13 3",
+    "url": "https://nextjs.org/blog/next-13-3",
+    "source": "nextjs",
+    "lastmod": "2026-02-26T16:20:51.869Z"
+  },
+  {
+    "slug": "next-13-4",
+    "title": "Next 13 4",
+    "url": "https://nextjs.org/blog/next-13-4",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "next-13-5",
+    "title": "Next 13 5",
+    "url": "https://nextjs.org/blog/next-13-5",
+    "source": "nextjs",
+    "lastmod": "2026-02-25T09:20:17.275Z"
+  },
+  {
+    "slug": "next-14",
+    "title": "Next 14",
+    "url": "https://nextjs.org/blog/next-14",
+    "source": "nextjs",
+    "lastmod": "2026-02-26T22:09:43.745Z"
+  },
+  {
+    "slug": "next-14-1",
+    "title": "Next 14 1",
+    "url": "https://nextjs.org/blog/next-14-1",
+    "source": "nextjs",
+    "lastmod": "2026-03-01T18:08:28.482Z"
+  },
+  {
+    "slug": "next-14-2",
+    "title": "Next 14 2",
+    "url": "https://nextjs.org/blog/next-14-2",
+    "source": "nextjs",
+    "lastmod": "2026-02-17T17:23:27.512Z"
+  },
+  {
+    "slug": "next-15",
+    "title": "Next 15",
+    "url": "https://nextjs.org/blog/next-15",
+    "source": "nextjs",
+    "lastmod": "2026-02-26T04:37:10.342Z"
+  },
+  {
+    "slug": "next-15-1",
+    "title": "Next 15 1",
+    "url": "https://nextjs.org/blog/next-15-1",
+    "source": "nextjs",
+    "lastmod": "2026-02-13T20:12:01.263Z"
+  },
+  {
+    "slug": "next-15-2",
+    "title": "Next 15 2",
+    "url": "https://nextjs.org/blog/next-15-2",
+    "source": "nextjs",
+    "lastmod": "2026-02-28T11:04:55.719Z"
+  },
+  {
+    "slug": "next-15-3",
+    "title": "Next 15 3",
+    "url": "https://nextjs.org/blog/next-15-3",
+    "source": "nextjs",
+    "lastmod": "2026-02-18T23:09:42.275Z"
+  },
+  {
+    "slug": "next-15-4",
+    "title": "Next 15 4",
+    "url": "https://nextjs.org/blog/next-15-4",
+    "source": "nextjs",
+    "lastmod": "2026-02-27T09:16:37.307Z"
+  },
+  {
+    "slug": "next-15-5",
+    "title": "Next 15 5",
+    "url": "https://nextjs.org/blog/next-15-5",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T14:19:05.526Z"
+  },
+  {
+    "slug": "next-15-rc",
+    "title": "Next 15 Rc",
+    "url": "https://nextjs.org/blog/next-15-rc",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T11:16:14.217Z"
+  },
+  {
+    "slug": "next-15-rc2",
+    "title": "Next 15 Rc2",
+    "url": "https://nextjs.org/blog/next-15-rc2",
+    "source": "nextjs",
+    "lastmod": "2026-03-01T07:15:49.386Z"
+  },
+  {
+    "slug": "next-16",
+    "title": "Next 16",
+    "url": "https://nextjs.org/blog/next-16",
+    "source": "nextjs",
+    "lastmod": "2026-02-27T07:21:29.620Z"
+  },
+  {
+    "slug": "next-16-1",
+    "title": "Next 16 1",
+    "url": "https://nextjs.org/blog/next-16-1",
+    "source": "nextjs",
+    "lastmod": "2026-02-26T10:19:10.574Z"
+  },
+  {
+    "slug": "next-16-beta",
+    "title": "Next 16 Beta",
+    "url": "https://nextjs.org/blog/next-16-beta",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T15:16:32.610Z"
+  },
+  {
+    "slug": "next-5",
+    "title": "Next 5",
+    "url": "https://nextjs.org/blog/next-5",
+    "source": "nextjs",
+    "lastmod": "2026-03-01T00:48:44.041Z"
+  },
+  {
+    "slug": "next-5-1",
+    "title": "Next 5 1",
+    "url": "https://nextjs.org/blog/next-5-1",
+    "source": "nextjs",
+    "lastmod": "2026-03-01T16:07:04.123Z"
+  },
+  {
+    "slug": "next-6",
+    "title": "Next 6",
+    "url": "https://nextjs.org/blog/next-6",
+    "source": "nextjs",
+    "lastmod": "2026-02-28T07:10:05.022Z"
+  },
+  {
+    "slug": "next-6-1",
+    "title": "Next 6 1",
+    "url": "https://nextjs.org/blog/next-6-1",
+    "source": "nextjs",
+    "lastmod": "2026-02-16T23:09:03.377Z"
+  },
+  {
+    "slug": "next-7",
+    "title": "Next 7",
+    "url": "https://nextjs.org/blog/next-7",
+    "source": "nextjs",
+    "lastmod": "2026-03-01T17:06:53.191Z"
+  },
+  {
+    "slug": "next-8",
+    "title": "Next 8",
+    "url": "https://nextjs.org/blog/next-8",
+    "source": "nextjs",
+    "lastmod": "2026-02-17T08:16:50.096Z"
+  },
+  {
+    "slug": "next-8-0-4",
+    "title": "Next 8 0 4",
+    "url": "https://nextjs.org/blog/next-8-0-4",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T14:19:05.526Z"
+  },
+  {
+    "slug": "next-8-1",
+    "title": "Next 8 1",
+    "url": "https://nextjs.org/blog/next-8-1",
+    "source": "nextjs",
+    "lastmod": "2026-03-01T11:05:47.971Z"
+  },
+  {
+    "slug": "next-9",
+    "title": "Next 9",
+    "url": "https://nextjs.org/blog/next-9",
+    "source": "nextjs",
+    "lastmod": "2026-02-27T12:13:23.876Z"
+  },
+  {
+    "slug": "next-9-0-7",
+    "title": "Next 9 0 7",
+    "url": "https://nextjs.org/blog/next-9-0-7",
+    "source": "nextjs",
+    "lastmod": "2026-02-28T07:10:05.022Z"
+  },
+  {
+    "slug": "next-9-1",
+    "title": "Next 9 1",
+    "url": "https://nextjs.org/blog/next-9-1",
+    "source": "nextjs",
+    "lastmod": "2026-02-16T06:27:46.582Z"
+  },
+  {
+    "slug": "next-9-1-7",
+    "title": "Next 9 1 7",
+    "url": "https://nextjs.org/blog/next-9-1-7",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T10:29:02.376Z"
+  },
+  {
+    "slug": "next-9-2",
+    "title": "Next 9 2",
+    "url": "https://nextjs.org/blog/next-9-2",
+    "source": "nextjs",
+    "lastmod": "2026-02-28T21:05:40.160Z"
+  },
+  {
+    "slug": "next-9-3",
+    "title": "Next 9 3",
+    "url": "https://nextjs.org/blog/next-9-3",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T14:19:05.526Z"
+  },
+  {
+    "slug": "next-9-4",
+    "title": "Next 9 4",
+    "url": "https://nextjs.org/blog/next-9-4",
+    "source": "nextjs",
+    "lastmod": "2026-02-17T15:19:52.631Z"
+  },
+  {
+    "slug": "our-journey-with-caching",
+    "title": "Our Journey With Caching",
+    "url": "https://nextjs.org/blog/our-journey-with-caching",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T10:13:53.424Z"
+  },
+  {
+    "slug": "security-nextjs-server-components-actions",
+    "title": "Security Nextjs Server Components Actions",
+    "url": "https://nextjs.org/blog/security-nextjs-server-components-actions",
+    "source": "nextjs",
+    "lastmod": "2026-02-14T04:34:55.690Z"
+  },
+  {
+    "slug": "security-update-2025-12-11",
+    "title": "Security Update 2025 12 11",
+    "url": "https://nextjs.org/blog/security-update-2025-12-11",
+    "source": "nextjs",
+    "lastmod": "2026-02-27T18:13:08.116Z"
+  },
+  {
+    "slug": "styling-next-with-styled-jsx",
+    "title": "Styling Next With Styled Jsx",
+    "url": "https://nextjs.org/blog/styling-next-with-styled-jsx",
+    "source": "nextjs",
+    "lastmod": "2026-02-14T04:34:55.690Z"
+  },
+  {
+    "slug": "turbopack-for-development-stable",
+    "title": "Turbopack For Development Stable",
+    "url": "https://nextjs.org/blog/turbopack-for-development-stable",
+    "source": "nextjs",
+    "lastmod": "2026-02-28T06:10:36.680Z"
+  },
+  {
+    "slug": "turbopack-incremental-computation",
+    "title": "Turbopack Incremental Computation",
+    "url": "https://nextjs.org/blog/turbopack-incremental-computation",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T19:17:06.324Z"
+  },
+  {
+    "slug": "webpack-memory",
+    "title": "Webpack Memory",
+    "url": "https://nextjs.org/blog/webpack-memory",
+    "source": "nextjs",
+    "lastmod": "2026-03-02T13:28:42.593Z"
+  },
+  {
+    "slug": "conf",
+    "title": "Conf",
+    "url": "https://nextjs.org/conf",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "login",
+    "title": "Login",
+    "url": "https://nextjs.org/conf/login",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "are-we-turbo-yet",
+    "title": "Are We Turbo Yet",
+    "url": "https://nextjs.org/conf/session/are-we-turbo-yet",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "build-scale-teach-architecting-and-scaling-a-production-ready-modern-course-platform-with-nextjs",
+    "title": "Build Scale Teach Architecting And Scaling A Production Ready Modern Course Platform With Nextjs",
+    "url": "https://nextjs.org/conf/session/build-scale-teach-architecting-and-scaling-a-production-ready-modern-course-platform-with-nextjs",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "building-full-stack-ai-applications-with-vercel-and-aws",
+    "title": "Building Full Stack Ai Applications With Vercel And Aws",
+    "url": "https://nextjs.org/conf/session/building-full-stack-ai-applications-with-vercel-and-aws",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "clankers-and-content-operations",
+    "title": "Clankers And Content Operations",
+    "url": "https://nextjs.org/conf/session/clankers-and-content-operations",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "closing-keynote-nextjsconf",
+    "title": "Closing Keynote Nextjsconf",
+    "url": "https://nextjs.org/conf/session/closing-keynote-nextjsconf",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "coding-for-the-future",
+    "title": "Coding For The Future",
+    "url": "https://nextjs.org/conf/session/coding-for-the-future",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "developer-experience-in-the-age-of-ai",
+    "title": "Developer Experience In The Age Of Ai",
+    "url": "https://nextjs.org/conf/session/developer-experience-in-the-age-of-ai",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "hands-on-how-to-migrate-to-nextjs-16-and-use-cache-copy",
+    "title": "Hands On How To Migrate To Nextjs 16 And Use Cache Copy",
+    "url": "https://nextjs.org/conf/session/hands-on-how-to-migrate-to-nextjs-16-and-use-cache-copy",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "identity-and-accountability-in-the-age-of-ai-agents",
+    "title": "Identity And Accountability In The Age Of Ai Agents",
+    "url": "https://nextjs.org/conf/session/identity-and-accountability-in-the-age-of-ai-agents",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "modern-nextjs-development-composition-caching-and-architecture",
+    "title": "Modern Nextjs Development Composition Caching And Architecture",
+    "url": "https://nextjs.org/conf/session/modern-nextjs-development-composition-caching-and-architecture",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "nextjs-bun",
+    "title": "Nextjs Bun",
+    "url": "https://nextjs.org/conf/session/nextjs-bun",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "nextjs-for-ai-agents",
+    "title": "Nextjs For Ai Agents",
+    "url": "https://nextjs.org/conf/session/nextjs-for-ai-agents",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "reactive-state-for-the-backend",
+    "title": "Reactive State For The Backend",
+    "url": "https://nextjs.org/conf/session/reactive-state-for-the-backend",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "shipping-at-warp-speed-building-with-nextjs-ai-as-your-dev-team",
+    "title": "Shipping At Warp Speed Building With Nextjs Ai As Your Dev Team",
+    "url": "https://nextjs.org/conf/session/shipping-at-warp-speed-building-with-nextjs-ai-as-your-dev-team",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "the-open-web",
+    "title": "The Open Web",
+    "url": "https://nextjs.org/conf/session/the-open-web",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "type-safe-url-state-in-nextjs-with-nuqs",
+    "title": "Type Safe Url State In Nextjs With Nuqs",
+    "url": "https://nextjs.org/conf/session/type-safe-url-state-in-nextjs-with-nuqs",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "why-your-consent-banner-should-be-in-your-bundle",
+    "title": "Why Your Consent Banner Should Be In Your Bundle",
+    "url": "https://nextjs.org/conf/session/why-your-consent-banner-should-be-in-your-bundle",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "speakers",
+    "title": "Speakers",
+    "url": "https://nextjs.org/conf/speakers",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "docs",
+    "title": "Docs",
+    "url": "https://nextjs.org/docs",
+    "source": "nextjs",
+    "lastmod": "2026-01-04T19:42:06.835Z"
+  },
+  {
+    "slug": "app",
+    "title": "App",
+    "url": "https://nextjs.org/docs/app",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "api-reference",
+    "title": "Api Reference",
+    "url": "https://nextjs.org/docs/app/api-reference",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "cli",
+    "title": "Cli",
+    "url": "https://nextjs.org/docs/app/api-reference/cli",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "next",
+    "title": "Next",
+    "url": "https://nextjs.org/docs/app/api-reference/cli/next",
+    "source": "nextjs",
+    "lastmod": "2026-02-27T19:23:19.766Z"
+  },
+  {
+    "slug": "components",
+    "title": "Components",
+    "url": "https://nextjs.org/docs/app/api-reference/components",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "font",
+    "title": "Font",
+    "url": "https://nextjs.org/docs/app/api-reference/components/font",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "form",
+    "title": "Form",
+    "url": "https://nextjs.org/docs/app/api-reference/components/form",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "image",
+    "title": "Image",
+    "url": "https://nextjs.org/docs/app/api-reference/components/image",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "link",
+    "title": "Link",
+    "url": "https://nextjs.org/docs/app/api-reference/components/link",
+    "source": "nextjs",
+    "lastmod": "2026-02-27T19:23:19.766Z"
+  },
+  {
+    "slug": "script",
+    "title": "Script",
+    "url": "https://nextjs.org/docs/app/api-reference/components/script",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "config",
+    "title": "Config",
+    "url": "https://nextjs.org/docs/app/api-reference/config",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "eslint",
+    "title": "Eslint",
+    "url": "https://nextjs.org/docs/app/api-reference/config/eslint",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "next-config-js",
+    "title": "Next Config Js",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js",
+    "source": "nextjs",
+    "lastmod": "2026-02-18T09:18:44.642Z"
+  },
+  {
+    "slug": "adapterPath",
+    "title": "AdapterPath",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/adapterPath",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "allowedDevOrigins",
+    "title": "AllowedDevOrigins",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "appDir",
+    "title": "AppDir",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/appDir",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "assetPrefix",
+    "title": "AssetPrefix",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/assetPrefix",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "authInterrupts",
+    "title": "AuthInterrupts",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/authInterrupts",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "basePath",
+    "title": "BasePath",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/basePath",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "browserDebugInfoInTerminal",
+    "title": "BrowserDebugInfoInTerminal",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/browserDebugInfoInTerminal",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "cacheComponents",
+    "title": "CacheComponents",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/cacheComponents",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "cacheHandlers",
+    "title": "CacheHandlers",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/cacheHandlers",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "cacheLife",
+    "title": "CacheLife",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/cacheLife",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "compress",
+    "title": "Compress",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/compress",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "crossOrigin",
+    "title": "CrossOrigin",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/crossOrigin",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "cssChunking",
+    "title": "CssChunking",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/cssChunking",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "deploymentId",
+    "title": "DeploymentId",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/deploymentId",
+    "source": "nextjs",
+    "lastmod": "2026-02-18T09:18:44.642Z"
+  },
+  {
+    "slug": "devIndicators",
+    "title": "DevIndicators",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/devIndicators",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "distDir",
+    "title": "DistDir",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/distDir",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "env",
+    "title": "Env",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/env",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "expireTime",
+    "title": "ExpireTime",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/expireTime",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "exportPathMap",
+    "title": "ExportPathMap",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/exportPathMap",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "generateBuildId",
+    "title": "GenerateBuildId",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/generateBuildId",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "generateEtags",
+    "title": "GenerateEtags",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/generateEtags",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "headers",
+    "title": "Headers",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/headers",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "htmlLimitedBots",
+    "title": "HtmlLimitedBots",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/htmlLimitedBots",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "httpAgentOptions",
+    "title": "HttpAgentOptions",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/httpAgentOptions",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "images",
+    "title": "Images",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/images",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "incrementalCacheHandlerPath",
+    "title": "IncrementalCacheHandlerPath",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/incrementalCacheHandlerPath",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "inlineCss",
+    "title": "InlineCss",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/inlineCss",
+    "source": "nextjs",
+    "lastmod": "2026-02-18T09:18:44.642Z"
+  },
+  {
+    "slug": "isolatedDevBuild",
+    "title": "IsolatedDevBuild",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/isolatedDevBuild",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "logging",
+    "title": "Logging",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/logging",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "mdxRs",
+    "title": "MdxRs",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/mdxRs",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "onDemandEntries",
+    "title": "OnDemandEntries",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/onDemandEntries",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "optimizePackageImports",
+    "title": "OptimizePackageImports",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/optimizePackageImports",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "output",
+    "title": "Output",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/output",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "pageExtensions",
+    "title": "PageExtensions",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/pageExtensions",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "poweredByHeader",
+    "title": "PoweredByHeader",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/poweredByHeader",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "productionBrowserSourceMaps",
+    "title": "ProductionBrowserSourceMaps",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/productionBrowserSourceMaps",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "proxyClientMaxBodySize",
+    "title": "ProxyClientMaxBodySize",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/proxyClientMaxBodySize",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "reactCompiler",
+    "title": "ReactCompiler",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/reactCompiler",
+    "source": "nextjs",
+    "lastmod": "2026-02-18T09:18:44.642Z"
+  },
+  {
+    "slug": "reactMaxHeadersLength",
+    "title": "ReactMaxHeadersLength",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/reactMaxHeadersLength",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "reactStrictMode",
+    "title": "ReactStrictMode",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/reactStrictMode",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "redirects",
+    "title": "Redirects",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/redirects",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "rewrites",
+    "title": "Rewrites",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/rewrites",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "sassOptions",
+    "title": "SassOptions",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/sassOptions",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "serverActions",
+    "title": "ServerActions",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/serverActions",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "serverComponentsHmrCache",
+    "title": "ServerComponentsHmrCache",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/serverComponentsHmrCache",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "serverExternalPackages",
+    "title": "ServerExternalPackages",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/serverExternalPackages",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "staleTimes",
+    "title": "StaleTimes",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/staleTimes",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "staticGeneration",
+    "title": "StaticGeneration",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/staticGeneration",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "taint",
+    "title": "Taint",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/taint",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "trailingSlash",
+    "title": "TrailingSlash",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/trailingSlash",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "transpilePackages",
+    "title": "TranspilePackages",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/transpilePackages",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "turbopack",
+    "title": "Turbopack",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "turbopackFileSystemCache",
+    "title": "TurbopackFileSystemCache",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopackFileSystemCache",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "typedRoutes",
+    "title": "TypedRoutes",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/typedRoutes",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "typescript",
+    "title": "Typescript",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/typescript",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "urlImports",
+    "title": "UrlImports",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/urlImports",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "useLightningcss",
+    "title": "UseLightningcss",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/useLightningcss",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "viewTransition",
+    "title": "ViewTransition",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/viewTransition",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "webVitalsAttribution",
+    "title": "WebVitalsAttribution",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/webVitalsAttribution",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "webpack",
+    "title": "Webpack",
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/webpack",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "directives",
+    "title": "Directives",
+    "url": "https://nextjs.org/docs/app/api-reference/directives",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "use-cache",
+    "title": "Use Cache",
+    "url": "https://nextjs.org/docs/app/api-reference/directives/use-cache",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "use-cache-private",
+    "title": "Use Cache Private",
+    "url": "https://nextjs.org/docs/app/api-reference/directives/use-cache-private",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "use-cache-remote",
+    "title": "Use Cache Remote",
+    "url": "https://nextjs.org/docs/app/api-reference/directives/use-cache-remote",
+    "source": "nextjs",
+    "lastmod": "2026-02-18T09:18:44.642Z"
+  },
+  {
+    "slug": "use-client",
+    "title": "Use Client",
+    "url": "https://nextjs.org/docs/app/api-reference/directives/use-client",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "use-server",
+    "title": "Use Server",
+    "url": "https://nextjs.org/docs/app/api-reference/directives/use-server",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "edge",
+    "title": "Edge",
+    "url": "https://nextjs.org/docs/app/api-reference/edge",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "file-conventions",
+    "title": "File Conventions",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "default",
+    "title": "Default",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/default",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "dynamic-routes",
+    "title": "Dynamic Routes",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/dynamic-routes",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T15:23:20.430Z"
+  },
+  {
+    "slug": "error",
+    "title": "Error",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/error",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "forbidden",
+    "title": "Forbidden",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/forbidden",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "instrumentation",
+    "title": "Instrumentation",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation",
+    "source": "nextjs",
+    "lastmod": "2026-02-18T09:18:44.642Z"
+  },
+  {
+    "slug": "instrumentation-client",
+    "title": "Instrumentation Client",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation-client",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "intercepting-routes",
+    "title": "Intercepting Routes",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/intercepting-routes",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "layout",
+    "title": "Layout",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/layout",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "loading",
+    "title": "Loading",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/loading",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "mdx-components",
+    "title": "Mdx Components",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/mdx-components",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "metadata",
+    "title": "Metadata",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/metadata",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "app-icons",
+    "title": "App Icons",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/metadata/app-icons",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "manifest",
+    "title": "Manifest",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/metadata/manifest",
+    "source": "nextjs",
+    "lastmod": "2026-02-27T19:23:19.766Z"
+  },
+  {
+    "slug": "opengraph-image",
+    "title": "Opengraph Image",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/metadata/opengraph-image",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "robots",
+    "title": "Robots",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/metadata/robots",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "sitemap",
+    "title": "Sitemap",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/metadata/sitemap",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "not-found",
+    "title": "Not Found",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/not-found",
+    "source": "nextjs",
+    "lastmod": "2026-02-27T19:23:19.766Z"
+  },
+  {
+    "slug": "page",
+    "title": "Page",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/page",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "parallel-routes",
+    "title": "Parallel Routes",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/parallel-routes",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "proxy",
+    "title": "Proxy",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/proxy",
+    "source": "nextjs",
+    "lastmod": "2026-02-18T09:18:44.642Z"
+  },
+  {
+    "slug": "public-folder",
+    "title": "Public Folder",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/public-folder",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "route",
+    "title": "Route",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "route-groups",
+    "title": "Route Groups",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-groups",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "route-segment-config",
+    "title": "Route Segment Config",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-segment-config",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "src-folder",
+    "title": "Src Folder",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/src-folder",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "template",
+    "title": "Template",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/template",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "unauthorized",
+    "title": "Unauthorized",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/unauthorized",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "functions",
+    "title": "Functions",
+    "url": "https://nextjs.org/docs/app/api-reference/functions",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "after",
+    "title": "After",
+    "url": "https://nextjs.org/docs/app/api-reference/functions/after",
+    "source": "nextjs",
+    "lastmod": "2026-02-18T09:18:44.642Z"
+  },
+  {
+    "slug": "cacheTag",
+    "title": "CacheTag",
+    "url": "https://nextjs.org/docs/app/api-reference/functions/cacheTag",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "connection",
+    "title": "Connection",
+    "url": "https://nextjs.org/docs/app/api-reference/functions/connection",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "cookies",
+    "title": "Cookies",
+    "url": "https://nextjs.org/docs/app/api-reference/functions/cookies",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "draft-mode",
+    "title": "Draft Mode",
+    "url": "https://nextjs.org/docs/app/api-reference/functions/draft-mode",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "fetch",
+    "title": "Fetch",
+    "url": "https://nextjs.org/docs/app/api-reference/functions/fetch",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "generate-image-metadata",
+    "title": "Generate Image Metadata",
+    "url": "https://nextjs.org/docs/app/api-reference/functions/generate-image-metadata",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "generate-metadata",
+    "title": "Generate Metadata",
+    "url": "https://nextjs.org/docs/app/api-reference/functions/generate-metadata",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "generate-sitemaps",
+    "title": "Generate Sitemaps",
+    "url": "https://nextjs.org/docs/app/api-reference/functions/generate-sitemaps",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  },
+  {
+    "slug": "generate-static-params",
+    "title": "Generate Static Params",
+    "url": "https://nextjs.org/docs/app/api-reference/functions/generate-static-params",
+    "source": "nextjs",
+    "lastmod": "2026-02-11T14:26:13.739Z"
+  }
+]

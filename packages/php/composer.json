@@ -1,0 +1,29 @@
+{
+  "name": "dehallucinate/dehallucinate",
+  "description": "Recover hallucinated URLs by matching 404 slugs to your real sitemap",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.2",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.0",
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "Dehallucinate\\": "src/"
+    },
+    "classmap": [
+      "src/Core/Types.php",
+      "src/Core/LLM.php"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Dehallucinate\\Tests\\": "tests/"
+    }
+  }
+}

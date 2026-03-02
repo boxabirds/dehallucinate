@@ -1,0 +1,34 @@
+{
+  "name": "@dehallucinate/typescript",
+  "version": "0.1.0",
+  "description": "Recover hallucinated URLs by matching 404 slugs to your real sitemap",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./cloudflare": {
+      "import": "./dist/adapters/cloudflare-worker.js",
+      "types": "./dist/adapters/cloudflare-worker.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "DEHALLUCINATE_E2E=1 vitest run tests/e2e",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "dotenv": "^17.3.1",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

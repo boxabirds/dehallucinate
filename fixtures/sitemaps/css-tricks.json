@@ -1,0 +1,1402 @@
+[
+  {
+    "slug": "quick-hit-54",
+    "title": "Quick Hit 54",
+    "url": "https://css-tricks.com/quick-hit-54/",
+    "source": "css-tricks",
+    "lastmod": "2025-08-08T17:14:44+00:00"
+  },
+  {
+    "slug": "how-to-prepare-for-css-specific-interview-questions",
+    "title": "How To Prepare For Css Specific Interview Questions",
+    "url": "https://css-tricks.com/how-to-prepare-for-css-specific-interview-questions/",
+    "source": "css-tricks",
+    "lastmod": "2025-08-08T13:43:20+00:00"
+  },
+  {
+    "slug": "bringing-back-parallax-with-scroll-driven-css-animations",
+    "title": "Bringing Back Parallax With Scroll Driven Css Animations",
+    "url": "https://css-tricks.com/bringing-back-parallax-with-scroll-driven-css-animations/",
+    "source": "css-tricks",
+    "lastmod": "2025-08-06T13:39:10+00:00"
+  },
+  {
+    "slug": "thinking-deeply-about-theming-and-color-naming",
+    "title": "Thinking Deeply About Theming And Color Naming",
+    "url": "https://css-tricks.com/thinking-deeply-about-theming-and-color-naming/",
+    "source": "css-tricks",
+    "lastmod": "2025-08-04T13:14:47+00:00"
+  },
+  {
+    "slug": "keeping-article-demos-alive-when-third-party-apis-die",
+    "title": "Keeping Article Demos Alive When Third Party Apis Die",
+    "url": "https://css-tricks.com/keeping-article-demos-alive-when-third-party-apis-die/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-30T13:21:08+00:00"
+  },
+  {
+    "slug": "making-a-masonry-layout-that-works-today",
+    "title": "Making A Masonry Layout That Works Today",
+    "url": "https://css-tricks.com/making-a-masonry-layout-that-works-today/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-28T12:42:19+00:00"
+  },
+  {
+    "slug": "quick-hit-53",
+    "title": "Quick Hit 53",
+    "url": "https://css-tricks.com/quick-hit-53/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-25T13:55:23+00:00"
+  },
+  {
+    "slug": "how-to-discover-a-css-trick",
+    "title": "How To Discover A Css Trick",
+    "url": "https://css-tricks.com/how-to-discover-a-css-trick/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-25T13:48:39+00:00"
+  },
+  {
+    "slug": "atomic-design-certification-course",
+    "title": "Atomic Design Certification Course",
+    "url": "https://css-tricks.com/atomic-design-certification-course/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-24T16:16:32+00:00"
+  },
+  {
+    "slug": "quick-hit-52",
+    "title": "Quick Hit 52",
+    "url": "https://css-tricks.com/quick-hit-52/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-23T19:51:45+00:00"
+  },
+  {
+    "slug": "a-first-look-at-the-interest-invoker-api-for-hover-triggered-popovers",
+    "title": "A First Look At The Interest Invoker Api For Hover Triggered Popovers",
+    "url": "https://css-tricks.com/a-first-look-at-the-interest-invoker-api-for-hover-triggered-popovers/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-23T12:36:51+00:00"
+  },
+  {
+    "slug": "a-primer-on-focus-trapping",
+    "title": "A Primer On Focus Trapping",
+    "url": "https://css-tricks.com/a-primer-on-focus-trapping/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-22T12:43:50+00:00"
+  },
+  {
+    "slug": "using-css-cascade-layers-with-tailwind-utilities",
+    "title": "Using Css Cascade Layers With Tailwind Utilities",
+    "url": "https://css-tricks.com/using-css-cascade-layers-with-tailwind-utilities/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-21T16:01:43+00:00"
+  },
+  {
+    "slug": "getting-creative-with-versal-letters",
+    "title": "Getting Creative With Versal Letters",
+    "url": "https://css-tricks.com/getting-creative-with-versal-letters/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-18T16:12:07+00:00"
+  },
+  {
+    "slug": "getting-clarity-on-apples-liquid-glass",
+    "title": "Getting Clarity On Apples Liquid Glass",
+    "url": "https://css-tricks.com/getting-clarity-on-apples-liquid-glass/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-17T13:23:55+00:00"
+  },
+  {
+    "slug": "what-i-took-from-the-state-of-dev-2025-survey",
+    "title": "What I Took From The State Of Dev 2025 Survey",
+    "url": "https://css-tricks.com/what-i-took-from-the-state-of-dev-2025-survey/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-16T12:54:17+00:00"
+  },
+  {
+    "slug": "a-better-api-for-the-intersection-and-mutation-observers",
+    "title": "A Better Api For The Intersection And Mutation Observers",
+    "url": "https://css-tricks.com/a-better-api-for-the-intersection-and-mutation-observers/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-14T16:49:10+00:00"
+  },
+  {
+    "slug": "setting-line-length-in-css-and-fitting-text-to-a-container",
+    "title": "Setting Line Length In Css And Fitting Text To A Container",
+    "url": "https://css-tricks.com/setting-line-length-in-css-and-fitting-text-to-a-container/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-14T12:38:26+00:00"
+  },
+  {
+    "slug": "scroll-driven-sticky-heading",
+    "title": "Scroll Driven Sticky Heading",
+    "url": "https://css-tricks.com/scroll-driven-sticky-heading/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-11T17:12:29+00:00"
+  },
+  {
+    "slug": "the-layout-maestro-course",
+    "title": "The Layout Maestro Course",
+    "url": "https://css-tricks.com/the-layout-maestro-course/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-11T17:07:15+00:00"
+  },
+  {
+    "slug": "workshop-notes-webstock-13",
+    "title": "Workshop Notes Webstock 13",
+    "url": "https://css-tricks.com/workshop-notes-webstock-13/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-11T16:11:15+00:00"
+  },
+  {
+    "slug": "workshop-notes-from-incontrol-hawaii",
+    "title": "Workshop Notes From Incontrol Hawaii",
+    "url": "https://css-tricks.com/workshop-notes-from-incontrol-hawaii/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-11T16:10:28+00:00"
+  },
+  {
+    "slug": "better-css-shapes-using-shape-part-4-close-and-move",
+    "title": "Better Css Shapes Using Shape Part 4 Close And Move",
+    "url": "https://css-tricks.com/better-css-shapes-using-shape-part-4-close-and-move/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-07T12:54:14+00:00"
+  },
+  {
+    "slug": "better-css-shapes-using-shape-part-1-lines-and-arcs",
+    "title": "Better Css Shapes Using Shape Part 1 Lines And Arcs",
+    "url": "https://css-tricks.com/better-css-shapes-using-shape-part-1-lines-and-arcs/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-07T12:50:09+00:00"
+  },
+  {
+    "slug": "better-css-shapes-using-shape-part-3-curves",
+    "title": "Better Css Shapes Using Shape Part 3 Curves",
+    "url": "https://css-tricks.com/better-css-shapes-using-shape-part-3-curves/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-07T12:48:52+00:00"
+  },
+  {
+    "slug": "better-css-shapes-using-shape-part-2-more-on-arcs",
+    "title": "Better Css Shapes Using Shape Part 2 More On Arcs",
+    "url": "https://css-tricks.com/better-css-shapes-using-shape-part-2-more-on-arcs/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-07T12:48:48+00:00"
+  },
+  {
+    "slug": "minding-the-gap",
+    "title": "Minding The Gap",
+    "url": "https://css-tricks.com/minding-the-gap/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-01T15:35:54+00:00"
+  },
+  {
+    "slug": "the-gap-strikes-back-now-stylable",
+    "title": "The Gap Strikes Back Now Stylable",
+    "url": "https://css-tricks.com/the-gap-strikes-back-now-stylable/",
+    "source": "css-tricks",
+    "lastmod": "2025-07-01T12:42:41+00:00"
+  },
+  {
+    "slug": "quick-hit-51",
+    "title": "Quick Hit 51",
+    "url": "https://css-tricks.com/quick-hit-51/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-27T15:30:43+00:00"
+  },
+  {
+    "slug": "kelpui",
+    "title": "Kelpui",
+    "url": "https://css-tricks.com/kelpui/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-27T13:51:13+00:00"
+  },
+  {
+    "slug": "css-blob-recipes",
+    "title": "Css Blob Recipes",
+    "url": "https://css-tricks.com/css-blob-recipes/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-27T13:48:43+00:00"
+  },
+  {
+    "slug": "poking-at-the-css-if-function-a-little-more-conditional-color-theming",
+    "title": "Poking At The Css If Function A Little More Conditional Color Theming",
+    "url": "https://css-tricks.com/poking-at-the-css-if-function-a-little-more-conditional-color-theming/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-26T16:46:11+00:00"
+  },
+  {
+    "slug": "css-color-functions",
+    "title": "Css Color Functions",
+    "url": "https://css-tricks.com/css-color-functions/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-26T13:42:10+00:00"
+  },
+  {
+    "slug": "lightly-poking-at-the-css-if-function-in-chrome-137",
+    "title": "Lightly Poking At The Css If Function In Chrome 137",
+    "url": "https://css-tricks.com/lightly-poking-at-the-css-if-function-in-chrome-137/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-25T15:30:49+00:00"
+  },
+  {
+    "slug": "color-everything-in-css",
+    "title": "Color Everything In Css",
+    "url": "https://css-tricks.com/color-everything-in-css/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-20T14:09:53+00:00"
+  },
+  {
+    "slug": "how-to-keep-up-with-new-css-features",
+    "title": "How To Keep Up With New Css Features",
+    "url": "https://css-tricks.com/how-to-keep-up-with-new-css-features/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-20T13:56:26+00:00"
+  },
+  {
+    "slug": "quick-hit-50",
+    "title": "Quick Hit 50",
+    "url": "https://css-tricks.com/quick-hit-50/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-17T15:57:37+00:00"
+  },
+  {
+    "slug": "fitting-text-to-a-container",
+    "title": "Fitting Text To A Container",
+    "url": "https://css-tricks.com/fitting-text-to-a-container/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-17T15:46:43+00:00"
+  },
+  {
+    "slug": "a-better-api-for-the-resize-observer",
+    "title": "A Better Api For The Resize Observer",
+    "url": "https://css-tricks.com/a-better-api-for-the-resize-observer/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-16T13:20:44+00:00"
+  },
+  {
+    "slug": "breaking-boundaries-building-a-tangram-puzzle-with-scss",
+    "title": "Breaking Boundaries Building A Tangram Puzzle With Scss",
+    "url": "https://css-tricks.com/breaking-boundaries-building-a-tangram-puzzle-with-scss/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-12T13:58:41+00:00"
+  },
+  {
+    "slug": "creating-an-auto-closing-notification-with-an-html-popover",
+    "title": "Creating An Auto Closing Notification With An Html Popover",
+    "url": "https://css-tricks.com/creating-an-auto-closing-notification-with-an-html-popover/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-09T12:58:41+00:00"
+  },
+  {
+    "slug": "the-state-of-css-2025-survey-is-out",
+    "title": "The State Of Css 2025 Survey Is Out",
+    "url": "https://css-tricks.com/the-state-of-css-2025-survey-is-out/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-05T17:15:00+00:00"
+  },
+  {
+    "slug": "exploring-the-css-contrast-color-function-a-second-time",
+    "title": "Exploring The Css Contrast Color Function A Second Time",
+    "url": "https://css-tricks.com/exploring-the-css-contrast-color-function-a-second-time/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-05T13:45:59+00:00"
+  },
+  {
+    "slug": "quick-hit-49",
+    "title": "Quick Hit 49",
+    "url": "https://css-tricks.com/quick-hit-49/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-03T16:14:51+00:00"
+  },
+  {
+    "slug": "getting-creative-with-html-dialog",
+    "title": "Getting Creative With Html Dialog",
+    "url": "https://css-tricks.com/getting-creative-with-html-dialog/",
+    "source": "css-tricks",
+    "lastmod": "2025-06-03T14:39:07+00:00"
+  },
+  {
+    "slug": "styling-counters-in-css",
+    "title": "Styling Counters In Css",
+    "url": "https://css-tricks.com/styling-counters-in-css/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-30T15:17:32+00:00"
+  },
+  {
+    "slug": "quick-hit-48",
+    "title": "Quick Hit 48",
+    "url": "https://css-tricks.com/quick-hit-48/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-27T21:02:36+00:00"
+  },
+  {
+    "slug": "using-styling-the-details-element",
+    "title": "Using Styling The Details Element",
+    "url": "https://css-tricks.com/using-styling-the-details-element/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-27T20:58:57+00:00"
+  },
+  {
+    "slug": "what-we-know-so-far-about-css-reading-order",
+    "title": "What We Know So Far About Css Reading Order",
+    "url": "https://css-tricks.com/what-we-know-so-far-about-css-reading-order/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-27T13:02:34+00:00"
+  },
+  {
+    "slug": "you-can-style-alt-text-like-any-other-text",
+    "title": "You Can Style Alt Text Like Any Other Text",
+    "url": "https://css-tricks.com/you-can-style-alt-text-like-any-other-text/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-22T14:43:12+00:00"
+  },
+  {
+    "slug": "svg-to-css-shape-converter",
+    "title": "Svg To Css Shape Converter",
+    "url": "https://css-tricks.com/svg-to-css-shape-converter/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-21T15:37:40+00:00"
+  },
+  {
+    "slug": "html-email-accessibility-report-2025",
+    "title": "Html Email Accessibility Report 2025",
+    "url": "https://css-tricks.com/html-email-accessibility-report-2025/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-19T13:00:55+00:00"
+  },
+  {
+    "slug": "a-readers-question-on-nested-lists",
+    "title": "A Readers Question On Nested Lists",
+    "url": "https://css-tricks.com/a-readers-question-on-nested-lists/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-19T12:32:25+00:00"
+  },
+  {
+    "slug": "scroll-driven-animations-inside-a-css-carousel",
+    "title": "Scroll Driven Animations Inside A Css Carousel",
+    "url": "https://css-tricks.com/scroll-driven-animations-inside-a-css-carousel/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-15T12:31:01+00:00"
+  },
+  {
+    "slug": "this-isnt-supposed-to-happen-troubleshooting-the-impossible",
+    "title": "This Isnt Supposed To Happen Troubleshooting The Impossible",
+    "url": "https://css-tricks.com/this-isnt-supposed-to-happen-troubleshooting-the-impossible/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-14T14:01:44+00:00"
+  },
+  {
+    "slug": "css-shape-commands",
+    "title": "Css Shape Commands",
+    "url": "https://css-tricks.com/css-shape-commands/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-12T14:24:56+00:00"
+  },
+  {
+    "slug": "using-pages-cms-for-static-site-content-management",
+    "title": "Using Pages Cms For Static Site Content Management",
+    "url": "https://css-tricks.com/using-pages-cms-for-static-site-content-management/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-12T12:42:12+00:00"
+  },
+  {
+    "slug": "why-is-nobody-using-the-hwb-color-function",
+    "title": "Why Is Nobody Using The Hwb Color Function",
+    "url": "https://css-tricks.com/why-is-nobody-using-the-hwb-color-function/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-08T20:56:01+00:00"
+  },
+  {
+    "slug": "quick-hit-47",
+    "title": "Quick Hit 47",
+    "url": "https://css-tricks.com/quick-hit-47/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-08T16:31:38+00:00"
+  },
+  {
+    "slug": "orbital-mechanics-or-how-i-optimized-a-css-keyframes-animation",
+    "title": "Orbital Mechanics Or How I Optimized A Css Keyframes Animation",
+    "url": "https://css-tricks.com/orbital-mechanics-or-how-i-optimized-a-css-keyframes-animation/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-08T12:33:32+00:00"
+  },
+  {
+    "slug": "gsap-is-now-completely-free-even-for-commercial-use",
+    "title": "Gsap Is Now Completely Free Even For Commercial Use",
+    "url": "https://css-tricks.com/gsap-is-now-completely-free-even-for-commercial-use/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-06T14:19:22+00:00"
+  },
+  {
+    "slug": "modern-scroll-shadows-using-scroll-driven-animations",
+    "title": "Modern Scroll Shadows Using Scroll Driven Animations",
+    "url": "https://css-tricks.com/modern-scroll-shadows-using-scroll-driven-animations/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-05T13:01:45+00:00"
+  },
+  {
+    "slug": "css-selectors",
+    "title": "Css Selectors",
+    "url": "https://css-tricks.com/css-selectors/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-02T14:43:25+00:00"
+  },
+  {
+    "slug": "quick-hit-46",
+    "title": "Quick Hit 46",
+    "url": "https://css-tricks.com/quick-hit-46/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-02T14:08:34+00:00"
+  },
+  {
+    "slug": "quick-hit-45",
+    "title": "Quick Hit 45",
+    "url": "https://css-tricks.com/quick-hit-45/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-01T14:29:32+00:00"
+  },
+  {
+    "slug": "state-of-devs-a-survey-for-every-developer",
+    "title": "State Of Devs A Survey For Every Developer",
+    "url": "https://css-tricks.com/state-of-devs-a-survey-for-every-developer/",
+    "source": "css-tricks",
+    "lastmod": "2025-05-01T12:35:14+00:00"
+  },
+  {
+    "slug": "revisiting-image-maps",
+    "title": "Revisiting Image Maps",
+    "url": "https://css-tricks.com/revisiting-image-maps/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-30T12:12:47+00:00"
+  },
+  {
+    "slug": "open-up-with-brad-frost-episode-2",
+    "title": "Open Up With Brad Frost Episode 2",
+    "url": "https://css-tricks.com/open-up-with-brad-frost-episode-2/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-29T14:27:27+00:00"
+  },
+  {
+    "slug": "anchor-positioning-just-dont-care-about-source-order",
+    "title": "Anchor Positioning Just Dont Care About Source Order",
+    "url": "https://css-tricks.com/anchor-positioning-just-dont-care-about-source-order/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-28T12:43:03+00:00"
+  },
+  {
+    "slug": "the-lost-css-tricks-of-cohost-org",
+    "title": "The Lost Css Tricks Of Cohost Org",
+    "url": "https://css-tricks.com/the-lost-css-tricks-of-cohost-org/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-24T12:49:44+00:00"
+  },
+  {
+    "slug": "quick-hit-44",
+    "title": "Quick Hit 44",
+    "url": "https://css-tricks.com/quick-hit-44/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-21T15:27:28+00:00"
+  },
+  {
+    "slug": "pretty-is-in-the-eye-of-the-beholder",
+    "title": "Pretty Is In The Eye Of The Beholder",
+    "url": "https://css-tricks.com/pretty-is-in-the-eye-of-the-beholder/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-18T12:12:37+00:00"
+  },
+  {
+    "slug": "a-super-flexible-css-carousel-enhanced-with-javascript-navigation",
+    "title": "A Super Flexible Css Carousel Enhanced With Javascript Navigation",
+    "url": "https://css-tricks.com/a-super-flexible-css-carousel-enhanced-with-javascript-navigation/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-17T14:15:58+00:00"
+  },
+  {
+    "slug": "how-to-make-a-css-only-carousel",
+    "title": "How To Make A Css Only Carousel",
+    "url": "https://css-tricks.com/how-to-make-a-css-only-carousel/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-17T14:15:08+00:00"
+  },
+  {
+    "slug": "css-only-carousel",
+    "title": "Css Only Carousel",
+    "url": "https://css-tricks.com/css-only-carousel/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-17T14:14:02+00:00"
+  },
+  {
+    "slug": "so-you-want-to-give-up-css-pre-and-post-processors",
+    "title": "So You Want To Give Up Css Pre And Post Processors",
+    "url": "https://css-tricks.com/so-you-want-to-give-up-css-pre-and-post-processors/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-17T12:38:08+00:00"
+  },
+  {
+    "slug": "using-css-backdrop-filter-for-ui-effects",
+    "title": "Using Css Backdrop Filter For Ui Effects",
+    "url": "https://css-tricks.com/using-css-backdrop-filter-for-ui-effects/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-16T12:34:53+00:00"
+  },
+  {
+    "slug": "next-level-css-styling-for-cursors",
+    "title": "Next Level Css Styling For Cursors",
+    "url": "https://css-tricks.com/next-level-css-styling-for-cursors/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-14T12:40:48+00:00"
+  },
+  {
+    "slug": "tailwinds-apply-feature-is-better-than-it-sounds",
+    "title": "Tailwinds Apply Feature Is Better Than It Sounds",
+    "url": "https://css-tricks.com/tailwinds-apply-feature-is-better-than-it-sounds/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-11T14:56:37+00:00"
+  },
+  {
+    "slug": "quick-hit-43",
+    "title": "Quick Hit 43",
+    "url": "https://css-tricks.com/quick-hit-43/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-11T14:49:38+00:00"
+  },
+  {
+    "slug": "css-tricks-chronicles-xliii",
+    "title": "Css Tricks Chronicles Xliii",
+    "url": "https://css-tricks.com/css-tricks-chronicles-xliii/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-11T12:39:29+00:00"
+  },
+  {
+    "slug": "cascading-layouts-a-workshop-on-resilient-css-layouts",
+    "title": "Cascading Layouts A Workshop On Resilient Css Layouts",
+    "url": "https://css-tricks.com/cascading-layouts-a-workshop-on-resilient-css-layouts/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-10T14:36:25+00:00"
+  },
+  {
+    "slug": "css-carousels",
+    "title": "Css Carousels",
+    "url": "https://css-tricks.com/css-carousels/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-09T13:00:27+00:00"
+  },
+  {
+    "slug": "feeling-like-i-have-no-release-a-journey-towards-sane-deployments",
+    "title": "Feeling Like I Have No Release A Journey Towards Sane Deployments",
+    "url": "https://css-tricks.com/feeling-like-i-have-no-release-a-journey-towards-sane-deployments/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-07T14:41:56+00:00"
+  },
+  {
+    "slug": "a-new-web-readiness-report",
+    "title": "A New Web Readiness Report",
+    "url": "https://css-tricks.com/a-new-web-readiness-report/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-04T13:05:35+00:00"
+  },
+  {
+    "slug": "smil-on",
+    "title": "Smil On",
+    "url": "https://css-tricks.com/smil-on/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-02T12:37:21+00:00"
+  },
+  {
+    "slug": "crafting-strong-dx-with-astro-components-and-typescript",
+    "title": "Crafting Strong Dx With Astro Components And Typescript",
+    "url": "https://css-tricks.com/crafting-strong-dx-with-astro-components-and-typescript/",
+    "source": "css-tricks",
+    "lastmod": "2025-04-01T13:53:05+00:00"
+  },
+  {
+    "slug": "worlds-collide-keyframe-collision-detection-using-style-queries",
+    "title": "Worlds Collide Keyframe Collision Detection Using Style Queries",
+    "url": "https://css-tricks.com/worlds-collide-keyframe-collision-detection-using-style-queries/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-31T14:59:49+00:00"
+  },
+  {
+    "slug": "quick-hit-42",
+    "title": "Quick Hit 42",
+    "url": "https://css-tricks.com/quick-hit-42/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-29T14:13:40+00:00"
+  },
+  {
+    "slug": "automated-visual-regression-testing-with-playwright",
+    "title": "Automated Visual Regression Testing With Playwright",
+    "url": "https://css-tricks.com/automated-visual-regression-testing-with-playwright/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-28T15:04:27+00:00"
+  },
+  {
+    "slug": "smil-is-dead-long-live-smil-a-guide-to-alternatives-to-smil-features",
+    "title": "Smil Is Dead Long Live Smil A Guide To Alternatives To Smil Features",
+    "url": "https://css-tricks.com/smil-is-dead-long-live-smil-a-guide-to-alternatives-to-smil-features/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-28T14:52:40+00:00"
+  },
+  {
+    "slug": "guide-svg-animations-smil",
+    "title": "Guide Svg Animations Smil",
+    "url": "https://css-tricks.com/guide-svg-animations-smil/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-28T14:37:51+00:00"
+  },
+  {
+    "slug": "case-study-combining-cutting-edge-css-features-into-a-course-navigation-component",
+    "title": "Case Study Combining Cutting Edge Css Features Into A Course Navigation Component",
+    "url": "https://css-tricks.com/case-study-combining-cutting-edge-css-features-into-a-course-navigation-component/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-25T12:47:21+00:00"
+  },
+  {
+    "slug": "a-guide-to-the-responsive-images-syntax-in-html",
+    "title": "A Guide To The Responsive Images Syntax In Html",
+    "url": "https://css-tricks.com/a-guide-to-the-responsive-images-syntax-in-html/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-24T18:04:04+00:00"
+  },
+  {
+    "slug": "support-logical-shorthands-in-css",
+    "title": "Support Logical Shorthands In Css",
+    "url": "https://css-tricks.com/support-logical-shorthands-in-css/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-24T14:06:21+00:00"
+  },
+  {
+    "slug": "revisiting-css-border-image",
+    "title": "Revisiting Css Border Image",
+    "url": "https://css-tricks.com/revisiting-css-border-image/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-21T13:24:24+00:00"
+  },
+  {
+    "slug": "quick-reminder-that-is-and-where-are-basically-the-same-with-one-key-difference",
+    "title": "Quick Reminder That Is And Where Are Basically The Same With One Key Difference",
+    "url": "https://css-tricks.com/quick-reminder-that-is-and-where-are-basically-the-same-with-one-key-difference/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-20T13:51:31+00:00"
+  },
+  {
+    "slug": "quick-hit-41",
+    "title": "Quick Hit 41",
+    "url": "https://css-tricks.com/quick-hit-41/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-19T15:39:14+00:00"
+  },
+  {
+    "slug": "svg-symbol-good-choice-icons",
+    "title": "Svg Symbol Good Choice Icons",
+    "url": "https://css-tricks.com/svg-symbol-good-choice-icons/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-19T13:15:08+00:00"
+  },
+  {
+    "slug": "quick-hit-40",
+    "title": "Quick Hit 40",
+    "url": "https://css-tricks.com/quick-hit-40/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-18T16:14:53+00:00"
+  },
+  {
+    "slug": "css-tricks-that-use-only-one-gradient",
+    "title": "Css Tricks That Use Only One Gradient",
+    "url": "https://css-tricks.com/css-tricks-that-use-only-one-gradient/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-14T20:02:03+00:00"
+  },
+  {
+    "slug": "quick-hit-39",
+    "title": "Quick Hit 39",
+    "url": "https://css-tricks.com/quick-hit-39/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-14T15:30:09+00:00"
+  },
+  {
+    "slug": "web-components-demystified",
+    "title": "Web Components Demystified",
+    "url": "https://css-tricks.com/web-components-demystified/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-14T12:52:02+00:00"
+  },
+  {
+    "slug": "powering-search-with-astro-actions-and-fuse-js",
+    "title": "Powering Search With Astro Actions And Fuse Js",
+    "url": "https://css-tricks.com/powering-search-with-astro-actions-and-fuse-js/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-11T15:26:13+00:00"
+  },
+  {
+    "slug": "leading-trim-the-future-of-digital-typesetting",
+    "title": "Leading Trim The Future Of Digital Typesetting",
+    "url": "https://css-tricks.com/leading-trim-the-future-of-digital-typesetting/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-11T14:32:48+00:00"
+  },
+  {
+    "slug": "css-grid-can-do-auto-height-transitions",
+    "title": "Css Grid Can Do Auto Height Transitions",
+    "url": "https://css-tricks.com/css-grid-can-do-auto-height-transitions/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-11T14:25:42+00:00"
+  },
+  {
+    "slug": "chrome-133-goodies",
+    "title": "Chrome 133 Goodies",
+    "url": "https://css-tricks.com/chrome-133-goodies/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-10T21:02:27+00:00"
+  },
+  {
+    "slug": "smashing-meets-accessibility",
+    "title": "Smashing Meets Accessibility",
+    "url": "https://css-tricks.com/smashing-meets-accessibility/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-10T15:08:49+00:00"
+  },
+  {
+    "slug": "quick-hit-38",
+    "title": "Quick Hit 38",
+    "url": "https://css-tricks.com/quick-hit-38/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-09T16:11:44+00:00"
+  },
+  {
+    "slug": "a-css-only-star-rating-component-and-more-part-2",
+    "title": "A Css Only Star Rating Component And More Part 2",
+    "url": "https://css-tricks.com/a-css-only-star-rating-component-and-more-part-2/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-07T19:57:10+00:00"
+  },
+  {
+    "slug": "a-css-only-star-rating-component-and-more-part-1",
+    "title": "A Css Only Star Rating Component And More Part 1",
+    "url": "https://css-tricks.com/a-css-only-star-rating-component-and-more-part-1/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-07T13:14:57+00:00"
+  },
+  {
+    "slug": "quick-hit-37",
+    "title": "Quick Hit 37",
+    "url": "https://css-tricks.com/quick-hit-37/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-06T16:55:11+00:00"
+  },
+  {
+    "slug": "maybe-dont-use-custom-properties-in-shorthand-properties",
+    "title": "Maybe Dont Use Custom Properties In Shorthand Properties",
+    "url": "https://css-tricks.com/maybe-dont-use-custom-properties-in-shorthand-properties/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-06T16:33:56+00:00"
+  },
+  {
+    "slug": "how-to-wait-for-the-sibling-count-and-sibling-index-functions",
+    "title": "How To Wait For The Sibling Count And Sibling Index Functions",
+    "url": "https://css-tricks.com/how-to-wait-for-the-sibling-count-and-sibling-index-functions/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-05T14:13:34+00:00"
+  },
+  {
+    "slug": "quick-hit-36",
+    "title": "Quick Hit 36",
+    "url": "https://css-tricks.com/quick-hit-36/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-05T13:57:00+00:00"
+  },
+  {
+    "slug": "grouping-selection-list-items-together-with-css-grid",
+    "title": "Grouping Selection List Items Together With Css Grid",
+    "url": "https://css-tricks.com/grouping-selection-list-items-together-with-css-grid/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-05T13:16:34+00:00"
+  },
+  {
+    "slug": "functions-in-css",
+    "title": "Functions In Css",
+    "url": "https://css-tricks.com/functions-in-css/",
+    "source": "css-tricks",
+    "lastmod": "2025-03-03T13:50:04+00:00"
+  },
+  {
+    "slug": "applying-the-web-dev-mindset-to-dealing-with-life-challenges",
+    "title": "Applying The Web Dev Mindset To Dealing With Life Challenges",
+    "url": "https://css-tricks.com/applying-the-web-dev-mindset-to-dealing-with-life-challenges/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-24T13:42:18+00:00"
+  },
+  {
+    "slug": "toe-dipping-into-view-transitions",
+    "title": "Toe Dipping Into View Transitions",
+    "url": "https://css-tricks.com/toe-dipping-into-view-transitions/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-21T15:57:47+00:00"
+  },
+  {
+    "slug": "working-with-multiple-css-anchors-and-popovers-inside-the-wordpress-loop",
+    "title": "Working With Multiple Css Anchors And Popovers Inside The Wordpress Loop",
+    "url": "https://css-tricks.com/working-with-multiple-css-anchors-and-popovers-inside-the-wordpress-loop/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-19T13:55:33+00:00"
+  },
+  {
+    "slug": "the-what-if-machine-bringing-the-iffy-future-of-css-into-the-present",
+    "title": "The What If Machine Bringing The Iffy Future Of Css Into The Present",
+    "url": "https://css-tricks.com/the-what-if-machine-bringing-the-iffy-future-of-css-into-the-present/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-17T14:24:42+00:00"
+  },
+  {
+    "slug": "handwriting-an-svg-heart-with-our-hearts",
+    "title": "Handwriting An Svg Heart With Our Hearts",
+    "url": "https://css-tricks.com/handwriting-an-svg-heart-with-our-hearts/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-14T13:25:12+00:00"
+  },
+  {
+    "slug": "baseline-status-in-a-wordpress-block",
+    "title": "Baseline Status In A Wordpress Block",
+    "url": "https://css-tricks.com/baseline-status-in-a-wordpress-block/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-13T17:04:20+00:00"
+  },
+  {
+    "slug": "scroll-driven-animations-notebook",
+    "title": "Scroll Driven Animations Notebook",
+    "url": "https://css-tricks.com/scroll-driven-animations-notebook/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-13T13:24:31+00:00"
+  },
+  {
+    "slug": "quick-hit-35",
+    "title": "Quick Hit 35",
+    "url": "https://css-tricks.com/quick-hit-35/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-12T16:55:25+00:00"
+  },
+  {
+    "slug": "make-any-file-a-template-using-this-hidden-macos-tool",
+    "title": "Make Any File A Template Using This Hidden Macos Tool",
+    "url": "https://css-tricks.com/make-any-file-a-template-using-this-hidden-macos-tool/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-10T17:00:41+00:00"
+  },
+  {
+    "slug": "organizing-design-system-component-patterns-with-css-cascade-layers",
+    "title": "Organizing Design System Component Patterns With Css Cascade Layers",
+    "url": "https://css-tricks.com/organizing-design-system-component-patterns-with-css-cascade-layers/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-10T14:06:53+00:00"
+  },
+  {
+    "slug": "container-query-units-cqi-and-cqb",
+    "title": "Container Query Units Cqi And Cqb",
+    "url": "https://css-tricks.com/container-query-units-cqi-and-cqb/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-06T15:29:37+00:00"
+  },
+  {
+    "slug": "making-money-with-web-skills",
+    "title": "Making Money With Web Skills",
+    "url": "https://css-tricks.com/making-money-with-web-skills/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-05T17:46:04+00:00"
+  },
+  {
+    "slug": "typecasting-and-viewport-transitions-in-css-with-tanatan2",
+    "title": "Typecasting And Viewport Transitions In Css With Tanatan2",
+    "url": "https://css-tricks.com/typecasting-and-viewport-transitions-in-css-with-tanatan2/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-12T14:15:28+00:00"
+  },
+  {
+    "slug": "compiling-css-with-vite-and-lightning-css",
+    "title": "Compiling Css With Vite And Lightning Css",
+    "url": "https://css-tricks.com/compiling-css-with-vite-and-lightning-css/",
+    "source": "css-tricks",
+    "lastmod": "2025-02-03T15:24:24+00:00"
+  },
+  {
+    "slug": "keeping-the-page-interactive-while-a-view-transition-is-running",
+    "title": "Keeping The Page Interactive While A View Transition Is Running",
+    "url": "https://css-tricks.com/keeping-the-page-interactive-while-a-view-transition-is-running/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-31T18:11:53+00:00"
+  },
+  {
+    "slug": "css-borders-using-masks",
+    "title": "Css Borders Using Masks",
+    "url": "https://css-tricks.com/css-borders-using-masks/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-30T12:53:08+00:00"
+  },
+  {
+    "slug": "what-on-earth-is-the-types-descriptor-in-view-transitions",
+    "title": "What On Earth Is The Types Descriptor In View Transitions",
+    "url": "https://css-tricks.com/what-on-earth-is-the-types-descriptor-in-view-transitions/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-29T14:14:16+00:00"
+  },
+  {
+    "slug": "the-mistakes-of-css",
+    "title": "The Mistakes Of Css",
+    "url": "https://css-tricks.com/the-mistakes-of-css/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-30T14:31:08+00:00"
+  },
+  {
+    "slug": "revisiting-css-multi-column-layout",
+    "title": "Revisiting Css Multi Column Layout",
+    "url": "https://css-tricks.com/revisiting-css-multi-column-layout/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-27T15:37:47+00:00"
+  },
+  {
+    "slug": "the-little-triangle-in-the-tooltip",
+    "title": "The Little Triangle In The Tooltip",
+    "url": "https://css-tricks.com/the-little-triangle-in-the-tooltip/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-26T21:25:35+00:00"
+  },
+  {
+    "slug": "quick-hit-33",
+    "title": "Quick Hit 33",
+    "url": "https://css-tricks.com/quick-hit-33/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-24T15:50:54+00:00"
+  },
+  {
+    "slug": "positioning-text-around-elements-with-css-offset",
+    "title": "Positioning Text Around Elements With Css Offset",
+    "url": "https://css-tricks.com/positioning-text-around-elements-with-css-offset/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-24T14:59:29+00:00"
+  },
+  {
+    "slug": "some-things-you-might-not-know-about-custom-counter-styles",
+    "title": "Some Things You Might Not Know About Custom Counter Styles",
+    "url": "https://css-tricks.com/some-things-you-might-not-know-about-custom-counter-styles/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-23T17:21:19+00:00"
+  },
+  {
+    "slug": "creating-a-starred-feed",
+    "title": "Creating A Starred Feed",
+    "url": "https://css-tricks.com/creating-a-starred-feed/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-21T14:21:37+00:00"
+  },
+  {
+    "slug": "fancy-menu-navigation-using-anchor-positioning",
+    "title": "Fancy Menu Navigation Using Anchor Positioning",
+    "url": "https://css-tricks.com/fancy-menu-navigation-using-anchor-positioning/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-17T14:57:52+00:00"
+  },
+  {
+    "slug": "web-slinger-css-across-the-swiper-verse",
+    "title": "Web Slinger Css Across The Swiper Verse",
+    "url": "https://css-tricks.com/web-slinger-css-across-the-swiper-verse/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-15T15:03:58+00:00"
+  },
+  {
+    "slug": "a-few-ways-that-cloudways-makes-running-this-site-a-little-easier",
+    "title": "A Few Ways That Cloudways Makes Running This Site A Little Easier",
+    "url": "https://css-tricks.com/a-few-ways-that-cloudways-makes-running-this-site-a-little-easier/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-14T15:12:09+00:00"
+  },
+  {
+    "slug": "quick-hit-34",
+    "title": "Quick Hit 34",
+    "url": "https://css-tricks.com/quick-hit-34/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-13T17:44:41+00:00"
+  },
+  {
+    "slug": "creating-an-editable-textarea-that-supports-syntax-highlighted-code",
+    "title": "Creating An Editable Textarea That Supports Syntax Highlighted Code",
+    "url": "https://css-tricks.com/creating-an-editable-textarea-that-supports-syntax-highlighted-code/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-13T15:18:08+00:00"
+  },
+  {
+    "slug": "the-importance-of-investing-in-soft-skills-in-the-age-of-ai",
+    "title": "The Importance Of Investing In Soft Skills In The Age Of Ai",
+    "url": "https://css-tricks.com/the-importance-of-investing-in-soft-skills-in-the-age-of-ai/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-10T14:58:31+00:00"
+  },
+  {
+    "slug": "tight-mode-why-browsers-produce-different-performance-results",
+    "title": "Tight Mode Why Browsers Produce Different Performance Results",
+    "url": "https://css-tricks.com/tight-mode-why-browsers-produce-different-performance-results/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-09T16:16:19+00:00"
+  },
+  {
+    "slug": "anchoreum-a-new-game-for-learning-anchor-positioning",
+    "title": "Anchoreum A New Game For Learning Anchor Positioning",
+    "url": "https://css-tricks.com/anchoreum-a-new-game-for-learning-anchor-positioning/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-07T15:27:33+00:00"
+  },
+  {
+    "slug": "holographic-trading-card-effect",
+    "title": "Holographic Trading Card Effect",
+    "url": "https://css-tricks.com/holographic-trading-card-effect/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-07T15:24:36+00:00"
+  },
+  {
+    "slug": "unleash-the-power-of-scroll-driven-animations",
+    "title": "Unleash The Power Of Scroll Driven Animations",
+    "url": "https://css-tricks.com/unleash-the-power-of-scroll-driven-animations/",
+    "source": "css-tricks",
+    "lastmod": "2025-01-06T15:13:35+00:00"
+  },
+  {
+    "slug": "thank-you-2024-edition",
+    "title": "Thank You 2024 Edition",
+    "url": "https://css-tricks.com/thank-you-2024-edition/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-30T16:16:29+00:00"
+  },
+  {
+    "slug": "csswg-minutes-telecon-2024-12-04-just-use-grid-vs-display-masonry",
+    "title": "Csswg Minutes Telecon 2024 12 04 Just Use Grid Vs Display Masonry",
+    "url": "https://css-tricks.com/csswg-minutes-telecon-2024-12-04-just-use-grid-vs-display-masonry/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-29T16:01:46+00:00"
+  },
+  {
+    "slug": "a-css-wishlist-for-2025",
+    "title": "A Css Wishlist For 2025",
+    "url": "https://css-tricks.com/a-css-wishlist-for-2025/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-23T15:08:37+00:00"
+  },
+  {
+    "slug": "aspect-ratio-boxes",
+    "title": "Aspect Ratio Boxes",
+    "url": "https://css-tricks.com/aspect-ratio-boxes/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-20T17:28:16+00:00"
+  },
+  {
+    "slug": "hash-tag-links-padding",
+    "title": "Hash Tag Links Padding",
+    "url": "https://css-tricks.com/hash-tag-links-padding/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-20T17:20:11+00:00"
+  },
+  {
+    "slug": "what-does-it-mean-to-be-full-stack",
+    "title": "What Does It Mean To Be Full Stack",
+    "url": "https://css-tricks.com/what-does-it-mean-to-be-full-stack/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-19T17:29:42+00:00"
+  },
+  {
+    "slug": "a-complete-guide-to-css-media-queries",
+    "title": "A Complete Guide To Css Media Queries",
+    "url": "https://css-tricks.com/a-complete-guide-to-css-media-queries/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-19T15:39:57+00:00"
+  },
+  {
+    "slug": "how-to-create-multi-step-forms-with-vanilla-javascript-and-css",
+    "title": "How To Create Multi Step Forms With Vanilla Javascript And Css",
+    "url": "https://css-tricks.com/how-to-create-multi-step-forms-with-vanilla-javascript-and-css/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-18T15:03:25+00:00"
+  },
+  {
+    "slug": "what-else-is-on-your-css-wishlist",
+    "title": "What Else Is On Your Css Wishlist",
+    "url": "https://css-tricks.com/what-else-is-on-your-css-wishlist/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-17T20:07:32+00:00"
+  },
+  {
+    "slug": "quick-hit-32",
+    "title": "Quick Hit 32",
+    "url": "https://css-tricks.com/quick-hit-32/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-13T15:58:48+00:00"
+  },
+  {
+    "slug": "the-different-and-modern-ways-to-toggle-content",
+    "title": "The Different And Modern Ways To Toggle Content",
+    "url": "https://css-tricks.com/the-different-and-modern-ways-to-toggle-content/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-12T19:11:59+00:00"
+  },
+  {
+    "slug": "quick-hit-31",
+    "title": "Quick Hit 31",
+    "url": "https://css-tricks.com/quick-hit-31/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-12T16:06:42+00:00"
+  },
+  {
+    "slug": "fluid-superscripts-and-subscripts",
+    "title": "Fluid Superscripts And Subscripts",
+    "url": "https://css-tricks.com/fluid-superscripts-and-subscripts/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-12T15:27:01+00:00"
+  },
+  {
+    "slug": "quick-hit-30-2",
+    "title": "Quick Hit 30 2",
+    "url": "https://css-tricks.com/quick-hit-30-2/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-11T18:04:51+00:00"
+  },
+  {
+    "slug": "smashing-meets-product-design",
+    "title": "Smashing Meets Product Design",
+    "url": "https://css-tricks.com/smashing-meets-product-design/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-10T16:01:20+00:00"
+  },
+  {
+    "slug": "transitioning-to-auto-height",
+    "title": "Transitioning To Auto Height",
+    "url": "https://css-tricks.com/transitioning-to-auto-height/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-10T15:50:11+00:00"
+  },
+  {
+    "slug": "poppin-in",
+    "title": "Poppin In",
+    "url": "https://css-tricks.com/poppin-in/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-10T15:47:11+00:00"
+  },
+  {
+    "slug": "yet-another-anchor-positioning-quirk",
+    "title": "Yet Another Anchor Positioning Quirk",
+    "url": "https://css-tricks.com/yet-another-anchor-positioning-quirk/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-09T16:54:02+00:00"
+  },
+  {
+    "slug": "css-wrapped-2024",
+    "title": "Css Wrapped 2024",
+    "url": "https://css-tricks.com/css-wrapped-2024/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-06T23:02:01+00:00"
+  },
+  {
+    "slug": "knowing-css-is-mastery-to-frontend-development",
+    "title": "Knowing Css Is Mastery To Frontend Development",
+    "url": "https://css-tricks.com/knowing-css-is-mastery-to-frontend-development/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-06T17:40:38+00:00"
+  },
+  {
+    "slug": "continuous-deployments-for-wordpress-using-github-actions",
+    "title": "Continuous Deployments For Wordpress Using Github Actions",
+    "url": "https://css-tricks.com/continuous-deployments-for-wordpress-using-github-actions/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-05T19:31:09+00:00"
+  },
+  {
+    "slug": "follow-up-we-officially-have-a-css-logo",
+    "title": "Follow Up We Officially Have A Css Logo",
+    "url": "https://css-tricks.com/follow-up-we-officially-have-a-css-logo/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-04T21:01:29+00:00"
+  },
+  {
+    "slug": "the-law-of-diminishing-returns",
+    "title": "The Law Of Diminishing Returns",
+    "url": "https://css-tricks.com/the-law-of-diminishing-returns/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-04T16:20:26+00:00"
+  },
+  {
+    "slug": "one-of-those-onboarding-uis-with-anchor-positioning",
+    "title": "One Of Those Onboarding Uis With Anchor Positioning",
+    "url": "https://css-tricks.com/one-of-those-onboarding-uis-with-anchor-positioning/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-04T15:31:49+00:00"
+  },
+  {
+    "slug": "ideas-naming-classes",
+    "title": "Ideas Naming Classes",
+    "url": "https://css-tricks.com/ideas-naming-classes/",
+    "source": "css-tricks",
+    "lastmod": "2024-12-04T15:13:51+00:00"
+  },
+  {
+    "slug": "wordpress-multi-multisite-a-case-study",
+    "title": "Wordpress Multi Multisite A Case Study",
+    "url": "https://css-tricks.com/wordpress-multi-multisite-a-case-study/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-27T16:09:20+00:00"
+  },
+  {
+    "slug": "alt-text-not-always-needed",
+    "title": "Alt Text Not Always Needed",
+    "url": "https://css-tricks.com/alt-text-not-always-needed/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-25T15:23:45+00:00"
+  },
+  {
+    "slug": "invoker-commands-additional-ways-to-work-with-dialog-popover-and-more",
+    "title": "Invoker Commands Additional Ways To Work With Dialog Popover And More",
+    "url": "https://css-tricks.com/invoker-commands-additional-ways-to-work-with-dialog-popover-and-more/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-22T13:53:39+00:00"
+  },
+  {
+    "slug": "solved-by-css-donuts-scopes",
+    "title": "Solved By Css Donuts Scopes",
+    "url": "https://css-tricks.com/solved-by-css-donuts-scopes/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-22T13:50:59+00:00"
+  },
+  {
+    "slug": "complete-css-course",
+    "title": "Complete Css Course",
+    "url": "https://css-tricks.com/complete-css-course/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-19T19:06:37+00:00"
+  },
+  {
+    "slug": "quick-hit-30",
+    "title": "Quick Hit 30",
+    "url": "https://css-tricks.com/quick-hit-30/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-18T22:23:56+00:00"
+  },
+  {
+    "slug": "quick-hit-29",
+    "title": "Quick Hit 29",
+    "url": "https://css-tricks.com/quick-hit-29/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-18T16:40:09+00:00"
+  },
+  {
+    "slug": "tim-brown-flexible-typesetting-is-now-yours-for-free",
+    "title": "Tim Brown Flexible Typesetting Is Now Yours For Free",
+    "url": "https://css-tricks.com/tim-brown-flexible-typesetting-is-now-yours-for-free/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-11T14:05:14+00:00"
+  },
+  {
+    "slug": "quick-hit-28",
+    "title": "Quick Hit 28",
+    "url": "https://css-tricks.com/quick-hit-28/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-08T16:37:02+00:00"
+  },
+  {
+    "slug": "the-css-has-selector",
+    "title": "The Css Has Selector",
+    "url": "https://css-tricks.com/the-css-has-selector/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-07T17:22:25+00:00"
+  },
+  {
+    "slug": "meta-theme-color-and-trickery",
+    "title": "Meta Theme Color And Trickery",
+    "url": "https://css-tricks.com/meta-theme-color-and-trickery/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-07T16:36:31+00:00"
+  },
+  {
+    "slug": "popping-comments-with-css-anchor-positioning-and-view-driven-animations",
+    "title": "Popping Comments With Css Anchor Positioning And View Driven Animations",
+    "url": "https://css-tricks.com/popping-comments-with-css-anchor-positioning-and-view-driven-animations/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-06T20:01:56+00:00"
+  },
+  {
+    "slug": "fluid-everything-else",
+    "title": "Fluid Everything Else",
+    "url": "https://css-tricks.com/fluid-everything-else/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-05T20:50:38+00:00"
+  },
+  {
+    "slug": "web-slinger-css-like-wow-js-but-with-css-y-scroll-animations",
+    "title": "Web Slinger Css Like Wow Js But With Css Y Scroll Animations",
+    "url": "https://css-tricks.com/web-slinger-css-like-wow-js-but-with-css-y-scroll-animations/",
+    "source": "css-tricks",
+    "lastmod": "2024-11-01T15:03:55+00:00"
+  },
+  {
+    "slug": "data-uris",
+    "title": "Data Uris",
+    "url": "https://css-tricks.com/data-uris/",
+    "source": "css-tricks",
+    "lastmod": "2024-10-30T17:35:09+00:00"
+  },
+  {
+    "slug": "state-of-css-2024-results",
+    "title": "State Of Css 2024 Results",
+    "url": "https://css-tricks.com/state-of-css-2024-results/",
+    "source": "css-tricks",
+    "lastmod": "2024-10-30T16:45:47+00:00"
+  },
+  {
+    "slug": "slide-through-unlimited-dimensions-with-css-scroll-timelines",
+    "title": "Slide Through Unlimited Dimensions With Css Scroll Timelines",
+    "url": "https://css-tricks.com/slide-through-unlimited-dimensions-with-css-scroll-timelines/",
+    "source": "css-tricks",
+    "lastmod": "2024-10-29T19:35:33+00:00"
+  },
+  {
+    "slug": "clarifying-the-relationship-between-popovers-and-dialogs",
+    "title": "Clarifying The Relationship Between Popovers And Dialogs",
+    "url": "https://css-tricks.com/clarifying-the-relationship-between-popovers-and-dialogs/",
+    "source": "css-tricks",
+    "lastmod": "2024-10-29T14:12:56+00:00"
+  },
+  {
+    "slug": "you-can-use-text-wrap-balance-on-icons",
+    "title": "You Can Use Text Wrap Balance On Icons",
+    "url": "https://css-tricks.com/you-can-use-text-wrap-balance-on-icons/",
+    "source": "css-tricks",
+    "lastmod": "2024-10-29T14:11:17+00:00"
+  },
+  {
+    "slug": "tooltip-best-practices",
+    "title": "Tooltip Best Practices",
+    "url": "https://css-tricks.com/tooltip-best-practices/",
+    "source": "css-tricks",
+    "lastmod": "2024-10-29T14:09:25+00:00"
+  },
+  {
+    "slug": "come-to-the-light-dark-side",
+    "title": "Come To The Light Dark Side",
+    "url": "https://css-tricks.com/come-to-the-light-dark-side/",
+    "source": "css-tricks",
+    "lastmod": "2024-10-29T14:07:09+00:00"
+  },
+  {
+    "slug": "left-and-right",
+    "title": "Left And Right",
+    "url": "https://css-tricks.com/left-and-right/",
+    "source": "css-tricks",
+    "lastmod": "2024-10-29T14:04:08+00:00"
+  },
+  {
+    "slug": "clamp-it-vs-code-extension",
+    "title": "Clamp It Vs Code Extension",
+    "url": "https://css-tricks.com/clamp-it-vs-code-extension/",
+    "source": "css-tricks",
+    "lastmod": "2024-10-23T13:15:35+00:00"
+  },
+  {
+    "slug": "deployment",
+    "title": "Deployment",
+    "url": "https://css-tricks.com/deployment/",
+    "source": "css-tricks",
+    "lastmod": "2024-10-22T16:17:58+00:00"
+  }
+]

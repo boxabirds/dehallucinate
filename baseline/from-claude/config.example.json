@@ -1,0 +1,15 @@
+{
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-2.0-flash-lite",
+    "api_key_env": "GEMINI_API_KEY",
+    "max_tokens": 300,
+    "temperature": 0.1
+  },
+  "thresholds": {
+    "redirect": 0.85,
+    "log_unmatched": true
+  },
+  "base_url": "https://yourblog.com",
+  "webhook_url": null
+}
